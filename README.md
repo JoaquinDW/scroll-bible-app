@@ -61,6 +61,8 @@ python3 tools/build_content.py KJV.json SpaRV.json world-english-bible/json
 
 Each verse card stores its text keyed by translation id (`"KJV"`, `"WEB"`, `"RV1909"`), and translations are declared with a `license` field. Adding NIV, ESV or RVR1960 later means adding a loader, a translation entry and another key. Views do not change.
 
+The seasonal Advent Journey (24 days, Dec 1 to Christmas Eve) is built separately by `tools/build_advent.py` into `Lumen/Resources/advent.json`, from the same sources and with the same arguments. `ContentStore` merges it ahead of the main catalog, and Home invites people onto it from Nov 27 to Dec 25.
+
 Explanations and quiz questions in the script are study aids written for this app. They are labeled "Study aid" in the UI, stay close to the text and avoid denominational positions. They should get a theological review before release.
 
 ## Finishing Focus Mode
@@ -72,11 +74,13 @@ Explanations and quiz questions in the script are study aids written for this ap
 
 ## Art: every asset that needs final illustration
 
-Every illustration is an `ArtLayer` (or `SheepView`) that looks up an image by name in `Assets.xcassets` and falls back to a painted placeholder. Add an image with the exact name below and it replaces the placeholder with no code change. Style (direction C, chosen Nov 2026): textured picture-book illustration in gouache and colored pencil, visible paper grain, soft brown pencil outlines, pastel sky in ivory, peach and blush, pale aqua sea, sage meadows, white daisies and coral flowers. The sheep has no halo in everyday states; a thin golden halo appears only in `sheep_celebrating`. Sheep and items are cut out with transparent backgrounds; scenes are full 1536 x 2752 paintings with no characters, leaving the lower center free for the sheep. Painted so far: the 7 sheep states, the 3 items, and `scene_meadow_day_01`, `scene_valley_dusk_01`, `scene_meadow_golden_01`, `scene_meadow_path_01`, `scene_night_stars_01`.
+Every illustration is an `ArtLayer` (or `SheepView`) that looks up an image by name in `Assets.xcassets` and falls back to a painted placeholder. Add an image with the exact name below and it replaces the placeholder with no code change. Style (direction C, chosen Nov 2026): textured picture-book illustration in gouache and colored pencil, visible paper grain, soft brown pencil outlines, pastel sky in ivory, peach and blush, pale aqua sea, sage meadows, white daisies and coral flowers. The sheep has no halo in everyday states; a thin golden halo appears only in `sheep_celebrating`. Sheep and items are cut out with transparent backgrounds; scenes are full 1536 x 2752 paintings with no characters, leaving the lower center free for the sheep. Painted so far: the 7 sheep states, the 3 items, and `scene_meadow_day_01`, `scene_valley_dusk_01`, `scene_meadow_golden_01`, `scene_meadow_path_01`, `scene_night_stars_01`, plus the Advent set below.
 
 ### Scenes (full-screen backgrounds behind verse cards)
 
 `scene_meadow_day_01`, `scene_meadow_path_01`, `scene_meadow_golden_01`, `scene_still_water_01`, `scene_sea_mist_01`, `scene_sea_storm_01`, `scene_hills_morning_01`, `scene_city_dawn_01`, `scene_rock_high_01`, `scene_tree_shade_01`, `scene_table_evening_01`, `scene_valley_dusk_01`, `scene_night_stars_01`
+
+Advent (painted, Dec 2026): `scene_bethlehem_stable_day_01` and `scene_bethlehem_night_01` (the nativity stable; Home uses them while the Advent Journey is current), `scene_wilderness_dawn_01`, `scene_nazareth_window_01`, `scene_shepherds_field_night_01`, `scene_advent_wreath_01`, and `journey_advent_destination` (the stable at the end of the Advent map).
 
 Ground layers used when a full scene is not supplied, named `ground_<terrain>_<mood>` with terrain `meadow | sea | hills | desert | valley` and mood `day | dawn | golden | dusk | night` (for example `ground_meadow_day`, `ground_hills_dusk`, `ground_meadow_night`), plus `hills_far_01`, `wildflowers_01`, `butterflies_01`.
 

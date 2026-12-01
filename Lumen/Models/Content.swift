@@ -109,6 +109,12 @@ struct ContentBundle: Codable {
     let journeys: [Journey]
 }
 
+/// A file that only adds Journeys, such as the seasonal `advent.json` (tools/build_advent.py).
+struct JourneyBundle: Codable {
+    let version: Int
+    let journeys: [Journey]
+}
+
 /// Loads seeded content from `content.json` (built by tools/build_content.py).
 /// A remote or licensed text provider can replace this later without touching views.
 final class ContentStore {
@@ -125,12 +131,26 @@ final class ContentStore {
             assertionFailure("content.json is missing or malformed")
             bundle = ContentBundle(version: 0, translations: [], journeys: [])
         }
+        // Seasonal Journeys come first so they are easy to find while they are in season.
+        let seasonal = ContentStore.extraFiles.flatMap { name -> [Journey] in
+            guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
+                  let data = try? Data(contentsOf: url),
+                  let decoded = try? JSONDecoder().decode(JourneyBundle.self, from: data) else {
+                assertionFailure("\(name).json is missing or malformed")
+                return []
+            }
+            return decoded.journeys
+        }
+        journeys = seasonal + bundle.journeys
     }
 
-    var journeys: [Journey] { bundle.journeys }
+    /// Extra Journey files shipped next to content.json.
+    private static let extraFiles = ["advent"]
+
+    let journeys: [Journey]
 
     func journey(_ id: String) -> Journey? {
-        bundle.journeys.first { $0.id == id }
+        journeys.first { $0.id == id }
     }
 
     func translations(for language: AppLanguage) -> [Translation] {
@@ -139,5 +159,17 @@ final class ContentStore {
 
     func translation(_ id: String) -> Translation? {
         bundle.translations.first { $0.id == id }
+    }
+}
+
+/// The Advent season, used to invite people onto the Advent Journey while it is in season.
+enum Advent {
+    static let journeyID = "advent"
+
+    /// From the end of November (the earliest First Sunday of Advent is Nov 27) to Christmas Day.
+    static func isInSeason(_ date: Date = Date(), calendar: Calendar = .current) -> Bool {
+        let c = calendar.dateComponents([.month, .day], from: date)
+        guard let month = c.month, let day = c.day else { return false }
+        return (month == 11 && day >= 27) || (month == 12 && day <= 25)
     }
 }
