@@ -114,6 +114,14 @@ enum Copy {
     static let saveVerse = LText("Save verse", "Guardar versículo")
     static let saved = LText("Saved", "Guardado")
     static let shareVerse = LText("Share verse", "Compartir versículo")
+
+    // MARK: Share with a friend
+    static let shareTitle = LText("Share with a friend", "Compartir con un amigo")
+    static let shareSend = LText("Send to a friend", "Enviar a un amigo")
+    static let shareTextOnly = LText("Send the text only", "Enviar solo el texto")
+    static let shareCardTagline = LText("5 minutes a day with the Word", "5 minutos al día con la Palabra")
+    static let shareInvite = LText("I'm reading the Bible a few minutes a day with \(Brand.name). Join me:", "Estoy leyendo la Biblia unos minutos al día con \(Brand.name). ¿Me acompañas?")
+    static let a11yShareCard = LText("Card to share: %@", "Tarjeta para compartir: %@")
     static let finish = LText("Finish", "Terminar")
     static let answerFirst = LText("Take your time. Answer to continue.", "Tómate tu tiempo. Responde para continuar.")
     static let notQuite = LText("Not quite. Have another look.", "Casi. Míralo otra vez.")

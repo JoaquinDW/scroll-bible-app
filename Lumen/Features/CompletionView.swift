@@ -14,6 +14,7 @@ struct CompletionView: View {
     @State private var shownXP = 0
     @State private var sheep: SheepState = .celebrating
     @State private var saved = false
+    @State private var sharing: ShareableVerse?
 
     private var keyCard: SessionCard? {
         let cards = plan.day.cards
@@ -79,7 +80,9 @@ struct CompletionView: View {
                                 }
                                 .buttonStyle(.quiet)
                                 .disabled(saved)
-                                ShareLink(item: "\(keyCard.ref?.display(lang) ?? "")\n\(keyCard.verseText(profile.translationID)) (\(profile.translationID))") {
+                                Button {
+                                    sharing = ShareableVerse(card: keyCard, translationID: profile.translationID, lang: lang)
+                                } label: {
                                     Label(Copy.shareVerse(lang), systemImage: "square.and.arrow.up")
                                 }
                                 .buttonStyle(.quiet)
@@ -99,6 +102,7 @@ struct CompletionView: View {
             }
         }
         .onAppear(perform: play)
+        .shareVerseSheet($sharing)
     }
 
     private struct Note {

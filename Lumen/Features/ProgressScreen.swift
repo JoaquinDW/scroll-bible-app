@@ -8,6 +8,7 @@ struct ProgressScreen: View {
     @Environment(\.lang) private var lang
     @Query(sort: \SessionRecord.completedAt) private var records: [SessionRecord]
     @Query(sort: \SavedVerse.savedAt, order: .reverse) private var savedVerses: [SavedVerse]
+    @State private var sharing: ShareableVerse?
 
     private var opened: Set<String> { JourneyProgress.booksOpened(in: records) }
 
@@ -37,6 +38,7 @@ struct ProgressScreen: View {
             .padding(.bottom, 24)
         }
         .background(Brand.Palette.ivory.ignoresSafeArea())
+        .shareVerseSheet($sharing)
     }
 
     private var levelCard: some View {
@@ -165,12 +167,23 @@ struct ProgressScreen: View {
                     .foregroundStyle(Brand.Palette.petrolSoft)
             } else {
                 ForEach(savedVerses.prefix(8)) { verse in
-                    VStack(alignment: .leading, spacing: 4) {
-                        Text(verse.reference).font(Brand.Fonts.reference).foregroundStyle(Brand.Palette.petrolSoft)
-                        Text(verse.text).font(Brand.Fonts.callout).foregroundStyle(Brand.Palette.brown)
+                    HStack(alignment: .top, spacing: 8) {
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(verse.reference).font(Brand.Fonts.reference).foregroundStyle(Brand.Palette.petrolSoft)
+                            Text(verse.text).font(Brand.Fonts.callout).foregroundStyle(Brand.Palette.brown)
+                        }
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .accessibilityElement(children: .combine)
+                        Button {
+                            sharing = ShareableVerse(saved: verse)
+                        } label: {
+                            Image(systemName: "square.and.arrow.up")
+                                .font(.system(size: 15, weight: .semibold))
+                                .foregroundStyle(Brand.Palette.petrol)
+                                .frame(width: 44, height: 44)
+                        }
+                        .accessibilityLabel(Text("\(Copy.shareVerse(lang)), \(verse.reference)"))
                     }
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .accessibilityElement(children: .combine)
                 }
             }
         }

@@ -25,6 +25,7 @@ struct SessionFlow: View {
     @State private var checkResults: [Int: Bool] = [:]
     @State private var savedCards: Set<Int> = []
     @State private var showUnderstand = false
+    @State private var sharing: ShareableVerse?
     @State private var needsAnswerHint = false
     @State private var result: CompletionResult?
 
@@ -104,6 +105,7 @@ struct SessionFlow: View {
                 .presentationDetents([.medium, .large])
                 .presentationDragIndicator(.visible)
         }
+        .shareVerseSheet($sharing)
     }
 
     private var cardTransition: AnyTransition {
@@ -206,7 +208,9 @@ struct SessionFlow: View {
                             .background(Circle().fill(Brand.Palette.paper.opacity(0.92)))
                     }
                     .accessibilityLabel(Text(Copy.saveVerse(lang)))
-                    ShareLink(item: shareText(card)) {
+                    Button {
+                        sharing = ShareableVerse(card: card, translationID: profile.translationID, lang: lang)
+                    } label: {
                         Image(systemName: "square.and.arrow.up")
                             .font(.system(size: 17, weight: .semibold))
                             .foregroundStyle(Brand.Palette.petrol)
@@ -264,10 +268,6 @@ struct SessionFlow: View {
     private func goBack() {
         guard index > 0 else { return }
         withAnimation(.easeInOut(duration: 0.45)) { index -= 1 }
-    }
-
-    private func shareText(_ card: SessionCard) -> String {
-        "\(card.ref?.display(lang) ?? "")\n\(card.verseText(profile.translationID)) (\(profile.translationID))"
     }
 
     private func toggleSave(_ card: SessionCard) {
