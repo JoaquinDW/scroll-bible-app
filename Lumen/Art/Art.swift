@@ -36,6 +36,12 @@ enum Art {
     // Journey nodes
     static func journeyNode(_ journeyAsset: String, state: String) -> String { "\(journeyAsset)_node_\(state)" }
     static func journeyCover(_ journeyAsset: String) -> String { "\(journeyAsset)_cover" }
+    /// Painting at the end of a Journey's path (the stable for Advent).
+    static func journeyDestination(_ journeyAsset: String) -> String { "\(journeyAsset)_destination" }
+
+    // Advent: the nativity (pesebre) replaces the meadow while the Advent Journey is current.
+    static let sceneStableDay = "scene_bethlehem_stable_day_01"
+    static let sceneStableNight = "scene_bethlehem_night_01"
 
     static func exists(_ name: String) -> Bool { UIImage(named: name) != nil }
 }

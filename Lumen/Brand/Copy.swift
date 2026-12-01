@@ -163,6 +163,8 @@ enum Copy {
     static let journeyProgress = LText("%ld of %ld days", "%ld de %ld días")
     static let journeyComingSoon = LText("This Journey is being prepared.", "Este Camino se está preparando.")
     static let journeyMakeCurrent = LText("Walk this Journey", "Recorrer este Camino")
+    static let adventInviteTitle = LText("Advent has begun", "Comenzó el Adviento")
+    static let adventInviteBody = LText("Walk the road to the manger, one day at a time", "Recorre el camino al pesebre, un día a la vez")
 
     // MARK: Progress
     static let progressTitle = LText("Progress", "Progreso")

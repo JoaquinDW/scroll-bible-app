@@ -1,0 +1,2966 @@
+{
+ "version": 1,
+ "journeys": [
+  {
+   "id": "advent",
+   "asset": "journey_advent",
+   "terrain": "bethlehem",
+   "seeded": true,
+   "title": {
+    "en": "Advent: The Road to the Manger",
+    "es": "Adviento: camino al pesebre"
+   },
+   "subtitle": {
+    "en": "24 days to Christmas Eve",
+    "es": "24 días hasta Nochebuena"
+   },
+   "books": [
+    "ISA",
+    "JHN",
+    "LUK",
+    "MAL",
+    "MAT",
+    "MRK",
+    "PHP",
+    "PSA",
+    "REV",
+    "ROM",
+    "ZEP"
+   ],
+   "totalDays": 24,
+   "days": [
+    {
+     "day": 1,
+     "title": {
+      "en": "Stay awake",
+      "es": "Velen"
+     },
+     "summary": {
+      "en": "Matthew 24, Romans 13",
+      "es": "Mateo 24, Romanos 13"
+     },
+     "keyCard": 2,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MAT",
+        "chapter": 24,
+        "verseStart": 42,
+        "verseEnd": 42
+       },
+       "scene": "scene_advent_wreath_01",
+       "text": {
+        "KJV": "Watch therefore: for ye know not what hour your Lord doth come.",
+        "WEB": "Watch therefore, for you don’t know in what hour your Lord comes.",
+        "RV1909": "Velad pues, porque no sabéis á qué hora ha de venir vuestro Señor."
+       },
+       "explain": {
+        "en": "Jesus asks his friends to stay awake: not out of fear, but because the one who is coming is worth waiting for.",
+        "es": "Jesús pide a sus amigos que estén despiertos: no por miedo, sino porque el que viene vale la espera."
+       },
+       "context": {
+        "en": "Advent means \"coming\". The Church begins its year by looking forward: to Christmas, and to the day Christ comes again.",
+        "es": "Adviento significa \"venida\". La Iglesia empieza su año mirando hacia adelante: a la Navidad y al día en que Cristo vuelva."
+       },
+       "apply": {
+        "en": "Choose one small sign to keep watch this month: a lit candle, a short prayer at night, a Bible on your nightstand.",
+        "es": "Elige un pequeño signo para velar este mes: una vela encendida, una oración breve a la noche, la Biblia en tu mesa de luz."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ROM",
+        "chapter": 13,
+        "verseStart": 11,
+        "verseEnd": 11
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.",
+        "WEB": "Do this, knowing the time, that it is already time for you to awaken out of sleep, for salvation is now nearer to us than when we first believed.",
+        "RV1909": "Y esto, conociendo el tiempo, que es ya hora de levantarnos del sueño; porque ahora nos está más cerca nuestra salud que cuando creímos."
+       },
+       "explain": {
+        "en": "Paul says it is time to wake up: salvation is closer now than when we first believed.",
+        "es": "Pablo dice que ya es hora de despertar: la salvación está más cerca que cuando creímos."
+       },
+       "context": {
+        "en": "Paul wrote to Christians in Rome who lived as if nothing would change. He reminds them that history is moving toward Christ.",
+        "es": "Pablo escribía a cristianos de Roma que vivían como si nada fuera a cambiar. Les recuerda que la historia avanza hacia Cristo."
+       },
+       "apply": {
+        "en": "What is putting you to sleep spiritually? Name it honestly before God.",
+        "es": "¿Qué te está adormeciendo espiritualmente? Nómbralo con honestidad delante de Dios."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ROM",
+        "chapter": 13,
+        "verseStart": 12,
+        "verseEnd": 12
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "The night is far spent, the day is at hand: let us therefore cast off the works of darkness, and let us put on the armour of light.",
+        "WEB": "The night is far gone, and the day is near. Let’s therefore throw off the deeds of darkness, and let’s put on the armor of light.",
+        "RV1909": "La noche ha pasado, y ha llegado el día: echemos, pues, las obras de las tinieblas, y vistámonos las armas de luz."
+       },
+       "explain": {
+        "en": "Night is almost over. So we take off what belongs to the dark and put on light, like clothes for a new day.",
+        "es": "La noche está avanzada. Por eso dejamos lo que pertenece a la oscuridad y nos vestimos de luz, como ropa para un día nuevo."
+       },
+       "context": {
+        "en": "Saint Augustine read the next verses of this chapter in a garden in Milan, and they changed his life.",
+        "es": "San Agustín leyó los versículos siguientes de este capítulo en un jardín de Milán, y le cambiaron la vida."
+       },
+       "apply": {
+        "en": "Pick one habit of the night to leave behind this Advent.",
+        "es": "Elige un hábito de la noche para dejar atrás en este Adviento."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "Why does Jesus ask us to stay awake?",
+        "es": "¿Por qué Jesús nos pide estar despiertos?"
+       },
+       "options": [
+        {
+         "en": "Because the one who comes is worth waiting for",
+         "es": "Porque el que viene vale la espera"
+        },
+        {
+         "en": "So we earn God's love by sleeping less",
+         "es": "Para ganarnos el amor de Dios durmiendo menos"
+        },
+        {
+         "en": "Because God likes to catch us off guard",
+         "es": "Porque a Dios le gusta tomarnos por sorpresa"
+        }
+       ],
+       "answer": 0,
+       "note": {
+        "en": "Watching is the posture of love: you stay awake for someone you are waiting for.",
+        "es": "Velar es la postura del amor: uno se queda despierto por alguien a quien espera."
+       }
+      }
+     ]
+    },
+    {
+     "day": 2,
+     "title": {
+      "en": "A great light",
+      "es": "Una gran luz"
+     },
+     "summary": {
+      "en": "Isaiah 9",
+      "es": "Isaías 9"
+     },
+     "keyCard": 0,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 9,
+        "verseStart": 2,
+        "verseEnd": 2
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "The people that walked in darkness have seen a great light: they that dwell in the land of the shadow of death, upon them hath the light shined.",
+        "WEB": "The people who walked in darkness have seen a great light. The light has shined on those who lived in the land of the shadow of death.",
+        "RV1909": "El pueblo que andaba en tinieblas vió gran luz: los que moraban en tierra de sombra de muerte, luz resplandeció sobre ellos."
+       },
+       "explain": {
+        "en": "Isaiah promises that people living in deep darkness will see a great light.",
+        "es": "Isaías promete que el pueblo que vive en oscuridad verá una gran luz."
+       },
+       "context": {
+        "en": "Isaiah spoke around 700 years before Jesus, when northern Israel had been crushed by Assyria. Matthew sees this light shining in Jesus (Matthew 4:16).",
+        "es": "Isaías habló unos 700 años antes de Jesús, cuando el norte de Israel había sido aplastado por Asiria. Mateo ve esta luz brillar en Jesús (Mateo 4:16)."
+       },
+       "apply": {
+        "en": "Bring to God one dark place in your life or in the world, and ask for his light there.",
+        "es": "Lleva a Dios un lugar oscuro de tu vida o del mundo, y pídele su luz allí."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 9,
+        "verseStart": 6,
+        "verseEnd": 6
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+        "WEB": "For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
+        "RV1909": "Porque un niño nos es nacido, hijo nos es dado; y el principado sobre su hombro: y llamaráse su nombre Admirable, Consejero, Dios fuerte, Padre eterno, Príncipe de paz."
+       },
+       "explain": {
+        "en": "The light arrives as a child. Each of his names tells us who he will be for us.",
+        "es": "La luz llega como un niño. Cada uno de sus nombres nos dice quién será para nosotros."
+       },
+       "context": {
+        "en": "These titles were given to kings, but no king of Israel lived up to them. Christians read them as fulfilled in Jesus.",
+        "es": "Estos títulos se daban a los reyes, pero ningún rey de Israel estuvo a su altura. Los cristianos los leen cumplidos en Jesús."
+       },
+       "apply": {
+        "en": "Which of these names do you need most today? Pray with it.",
+        "es": "¿Cuál de estos nombres necesitas más hoy? Reza con él."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "How does the promised light arrive in Isaiah 9?",
+        "es": "¿Cómo llega la luz prometida en Isaías 9?"
+       },
+       "options": [
+        {
+         "en": "As an army",
+         "es": "Como un ejército"
+        },
+        {
+         "en": "As a child who is born",
+         "es": "Como un niño que nace"
+        },
+        {
+         "en": "As a fire from the sky",
+         "es": "Como fuego del cielo"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "God chose the smallest way in: a child. That is the whole surprise of Christmas.",
+        "es": "Dios eligió la entrada más pequeña: un niño. Esa es toda la sorpresa de la Navidad."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 9,
+        "verseStart": 7,
+        "verseEnd": 7
+       },
+       "scene": "scene_advent_wreath_01",
+       "text": {
+        "KJV": "Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the Lord of hosts will perform this.",
+        "WEB": "Of the increase of his government and of peace there shall be no end, on David’s throne, and on his kingdom, to establish it, and to uphold it with justice and with righteousness from that time on, even forever. The zeal of Yahweh of Armies will perform this.",
+        "RV1909": "Lo dilatado de su imperio y la paz no tendrán término, sobre el trono de David, y sobre su reino, disponiéndolo y confirmándolo en juicio y en justicia desde ahora para siempre. El celo de Jehová de los ejércitos hará esto."
+       },
+       "explain": {
+        "en": "His peace will have no end, and his kingdom will be built on justice.",
+        "es": "Su paz no tendrá fin, y su reino se apoyará en la justicia."
+       },
+       "context": {
+        "en": "\"The zeal of the Lord will do this\": the promise does not depend on human strength.",
+        "es": "\"El celo del Señor hará esto\": la promesa no depende de la fuerza humana."
+       },
+       "apply": {
+        "en": "Do one concrete thing for peace today, at home or at work.",
+        "es": "Haz hoy algo concreto por la paz, en casa o en el trabajo."
+       }
+      }
+     ]
+    },
+    {
+     "day": 3,
+     "title": {
+      "en": "A shoot from the stump",
+      "es": "Un retoño del tronco"
+     },
+     "summary": {
+      "en": "Isaiah 11",
+      "es": "Isaías 11"
+     },
+     "keyCard": 0,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 11,
+        "verseStart": 1,
+        "verseEnd": 1
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots:",
+        "WEB": "A shoot will come out of the stock of Jesse, and a branch out of his roots will bear fruit.",
+        "RV1909": "Y saldrá una vara del tronco de Isaí, y un vástago retoñará de sus raíces."
+       },
+       "explain": {
+        "en": "From a cut-down stump, new life sprouts. God's promise survives when everything seems finished.",
+        "es": "De un tronco cortado brota vida nueva. La promesa de Dios sobrevive cuando todo parece terminado."
+       },
+       "context": {
+        "en": "Jesse was King David's father. David's royal line had been \"cut down\" by exile, but God promised a new shoot from it.",
+        "es": "Isaí era el padre del rey David. La línea real de David había sido \"cortada\" por el destierro, pero Dios prometió un brote nuevo."
+       },
+       "apply": {
+        "en": "Is there something in you that feels like a dead stump? Ask God to make it sprout.",
+        "es": "¿Hay algo en ti que parece un tronco seco? Pídele a Dios que lo haga brotar."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 11,
+        "verseStart": 2,
+        "verseEnd": 2
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "And the spirit of the Lord shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the Lord;",
+        "WEB": "Yahweh’s Spirit will rest on him: the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of Yahweh.",
+        "RV1909": "Y reposará sobre él el espíritu de Jehová; espíritu de sabiduría y de inteligencia, espíritu de consejo y de fortaleza, espíritu de conocimiento y de temor de Jehová."
+       },
+       "explain": {
+        "en": "The Spirit of the Lord will rest on this king: wisdom, understanding, counsel, strength, knowledge and fear of the Lord.",
+        "es": "El Espíritu del Señor reposará sobre este rey: sabiduría, inteligencia, consejo, fortaleza, ciencia y temor del Señor."
+       },
+       "context": {
+        "en": "The Church's tradition sees in this verse the gifts of the Holy Spirit, given to Christ and shared with us.",
+        "es": "La tradición de la Iglesia ve en este versículo los dones del Espíritu Santo, dados a Cristo y compartidos con nosotros."
+       },
+       "apply": {
+        "en": "Ask the Holy Spirit for the gift you need most this week.",
+        "es": "Pídele al Espíritu Santo el don que más necesitas esta semana."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "What image does Isaiah use for the coming king?",
+        "es": "¿Qué imagen usa Isaías para el rey que viene?"
+       },
+       "options": [
+        {
+         "en": "A great tower",
+         "es": "Una gran torre"
+        },
+        {
+         "en": "A shoot from a cut tree",
+         "es": "Un retoño de un árbol cortado"
+        },
+        {
+         "en": "A lion on a throne",
+         "es": "Un león en un trono"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "New life from what looked dead: that is how God keeps his promises.",
+        "es": "Vida nueva de lo que parecía muerto: así cumple Dios sus promesas."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 11,
+        "verseStart": 6,
+        "verseEnd": 6
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them.",
+        "WEB": "The wolf will live with the lamb, and the leopard will lie down with the young goat, the calf, the young lion, and the fattened calf together; and a little child will lead them.",
+        "RV1909": "Morará el lobo con el cordero, y el tigre con el cabrito se acostará: el becerro y el león y la bestia doméstica andarán juntos, y un niño los pastoreará."
+       },
+       "explain": {
+        "en": "In his kingdom, enemies live side by side: the wolf with the lamb, and a little child leads them.",
+        "es": "En su reino, los enemigos conviven: el lobo con el cordero, y un niño pequeño los guía."
+       },
+       "context": {
+        "en": "This is a picture of the peace Christ brings, a peace that reaches all of creation.",
+        "es": "Es una imagen de la paz que trae Cristo, una paz que alcanza a toda la creación."
+       },
+       "apply": {
+        "en": "Who is your \"wolf\"? Pray for that person by name.",
+        "es": "¿Quién es tu \"lobo\"? Reza por esa persona por su nombre."
+       }
+      }
+     ]
+    },
+    {
+     "day": 4,
+     "title": {
+      "en": "God with us",
+      "es": "Dios con nosotros"
+     },
+     "summary": {
+      "en": "Isaiah 7, Matthew 1 and 28",
+      "es": "Isaías 7, Mateo 1 y 28"
+     },
+     "keyCard": 1,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 7,
+        "verseStart": 14,
+        "verseEnd": 14
+       },
+       "scene": "scene_advent_wreath_01",
+       "text": {
+        "KJV": "Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.",
+        "WEB": "Therefore the Lord himself will give you a sign. Behold, the virgin will conceive, and bear a son, and shall call his name Immanuel.",
+        "RV1909": "Por tanto el mismo Señor os dará señal: He aquí que la virgen concebirá, y parirá hijo, y llamará su nombre Emmanuel."
+       },
+       "explain": {
+        "en": "God himself gives a sign: a virgin will conceive and bear a son called Emmanuel.",
+        "es": "Dios mismo da una señal: la virgen concebirá y dará a luz un hijo llamado Emanuel."
+       },
+       "context": {
+        "en": "King Ahaz was afraid and refused to ask God for a sign. God gave one anyway, bigger than Ahaz could imagine.",
+        "es": "El rey Acaz tenía miedo y no quiso pedir una señal a Dios. Dios la dio igual, más grande de lo que Acaz podía imaginar."
+       },
+       "apply": {
+        "en": "Ask God for a sign of his presence today, and keep your eyes open for it.",
+        "es": "Pídele a Dios una señal de su presencia hoy, y mantén los ojos abiertos."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MAT",
+        "chapter": 1,
+        "verseStart": 23,
+        "verseEnd": 23
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.",
+        "WEB": "“Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel;” which is, being interpreted, “God with us.”",
+        "RV1909": "He aquí la virgen concebirá y parirá un hijo, y llamarás su nombre Emmanuel, que declarado, es: Con nosotros Dios."
+       },
+       "explain": {
+        "en": "Matthew explains the name: Emmanuel means \"God with us\".",
+        "es": "Mateo explica el nombre: Emanuel significa \"Dios con nosotros\"."
+       },
+       "context": {
+        "en": "Matthew wrote for Jewish readers and shows again and again how Jesus fulfils the promises of the prophets.",
+        "es": "Mateo escribía para lectores judíos y muestra una y otra vez cómo Jesús cumple las promesas de los profetas."
+       },
+       "apply": {
+        "en": "Repeat quietly through the day: \"God is with me\".",
+        "es": "Repite en silencio durante el día: \"Dios está conmigo\"."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "What does \"Emmanuel\" mean?",
+        "es": "¿Qué significa \"Emanuel\"?"
+       },
+       "options": [
+        {
+         "en": "God is far away",
+         "es": "Dios está lejos"
+        },
+        {
+         "en": "God with us",
+         "es": "Dios con nosotros"
+        },
+        {
+         "en": "King of kings",
+         "es": "Rey de reyes"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "Matthew opens his Gospel with \"God with us\" and closes it with Jesus saying \"I am with you always\".",
+        "es": "Mateo abre su Evangelio con \"Dios con nosotros\" y lo cierra con Jesús diciendo \"yo estoy con ustedes todos los días\"."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MAT",
+        "chapter": 28,
+        "verseStart": 20,
+        "verseEnd": 20
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.",
+        "WEB": "Teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.” Amen.",
+        "RV1909": "Enseñándoles que guarden todas las cosas que os he mandado: y he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo. Amén."
+       },
+       "explain": {
+        "en": "The last words of Matthew's Gospel repeat the first promise: Jesus stays with us every day.",
+        "es": "Las últimas palabras del Evangelio de Mateo repiten la primera promesa: Jesús se queda con nosotros todos los días."
+       },
+       "context": {
+        "en": "The child of Bethlehem and the risen Lord are the same: God who does not leave.",
+        "es": "El niño de Belén y el Señor resucitado son el mismo: Dios que no se va."
+       },
+       "apply": {
+        "en": "Where do you feel most alone? Invite Jesus there.",
+        "es": "¿Dónde te sientes más solo? Invita a Jesús allí."
+       }
+      }
+     ]
+    },
+    {
+     "day": 5,
+     "title": {
+      "en": "Comfort my people",
+      "es": "Consuelen a mi pueblo"
+     },
+     "summary": {
+      "en": "Isaiah 40",
+      "es": "Isaías 40"
+     },
+     "keyCard": 2,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 40,
+        "verseStart": 1,
+        "verseEnd": 1
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "Comfort ye, comfort ye my people, saith your God.",
+        "WEB": "“Comfort, comfort my people,” says your God.",
+        "RV1909": "Consolaos, consolaos, pueblo mío, dice vuestro Dios."
+       },
+       "explain": {
+        "en": "After long suffering, God's first word is tenderness: comfort my people.",
+        "es": "Después de mucho sufrimiento, la primera palabra de Dios es ternura: consuelen a mi pueblo."
+       },
+       "context": {
+        "en": "This chapter was written for Israel in exile in Babylon. It opens the \"Book of Consolation\" (Isaiah 40 to 55).",
+        "es": "Este capítulo fue escrito para Israel desterrado en Babilonia. Abre el \"Libro de la Consolación\" (Isaías 40 a 55)."
+       },
+       "apply": {
+        "en": "Who around you needs comfort? Send them a kind word today.",
+        "es": "¿Quién a tu alrededor necesita consuelo? Envíale hoy una palabra amable."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 40,
+        "verseStart": 3,
+        "verseEnd": 3
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "The voice of him that crieth in the wilderness, Prepare ye the way of the Lord, make straight in the desert a highway for our God.",
+        "WEB": "The voice of one who calls out, “Prepare the way of Yahweh in the wilderness! Make a level highway in the desert for our God.",
+        "RV1909": "Voz que clama en el desierto: Barred camino á Jehová: enderezad calzada en la soledad á nuestro Dios."
+       },
+       "explain": {
+        "en": "A voice cries out: prepare a road for God in the desert.",
+        "es": "Una voz clama: preparen un camino para Dios en el desierto."
+       },
+       "context": {
+        "en": "All four Gospels apply this verse to John the Baptist, who prepared the way for Jesus.",
+        "es": "Los cuatro Evangelios aplican este versículo a Juan el Bautista, que preparó el camino de Jesús."
+       },
+       "apply": {
+        "en": "What is blocking the road for God in your life? Clear one obstacle this week.",
+        "es": "¿Qué bloquea el camino de Dios en tu vida? Quita un obstáculo esta semana."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 40,
+        "verseStart": 11,
+        "verseEnd": 11
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "He shall feed his flock like a shepherd: he shall gather the lambs with his arm, and carry them in his bosom, and shall gently lead those that are with young.",
+        "WEB": "He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young.",
+        "RV1909": "Como pastor apacentará su rebaño; en su brazo cogerá los corderos, y en su seno los llevará; pastoreará suavemente las paridas."
+       },
+       "explain": {
+        "en": "God comes like a shepherd: he feeds his flock, carries the lambs in his arms and leads gently.",
+        "es": "Dios viene como un pastor: apacienta su rebaño, lleva los corderos en brazos y guía con suavidad."
+       },
+       "context": {
+        "en": "The God who comes is strong (verse 10) and gentle at once. Jesus will call himself the Good Shepherd.",
+        "es": "El Dios que viene es fuerte (versículo 10) y tierno a la vez. Jesús se llamará a sí mismo el Buen Pastor."
+       },
+       "apply": {
+        "en": "Let yourself be carried today. Tell God what is too heavy for you.",
+        "es": "Déjate llevar hoy. Dile a Dios lo que es demasiado pesado para ti."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "How does Isaiah 40 describe the way God comes?",
+        "es": "¿Cómo describe Isaías 40 la manera en que Dios viene?"
+       },
+       "options": [
+        {
+         "en": "Like a shepherd carrying his lambs",
+         "es": "Como un pastor que lleva sus corderos"
+        },
+        {
+         "en": "Like a judge who punishes",
+         "es": "Como un juez que castiga"
+        },
+        {
+         "en": "Like a storm",
+         "es": "Como una tormenta"
+        }
+       ],
+       "answer": 0,
+       "note": {
+        "en": "Power and tenderness together: that is the God of Advent.",
+        "es": "Poder y ternura juntos: ese es el Dios del Adviento."
+       }
+      }
+     ]
+    },
+    {
+     "day": 6,
+     "title": {
+      "en": "Those who wait",
+      "es": "Los que esperan"
+     },
+     "summary": {
+      "en": "Isaiah 40, Psalm 130",
+      "es": "Isaías 40, Salmo 130"
+     },
+     "keyCard": 1,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 40,
+        "verseStart": 29,
+        "verseEnd": 29
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "He giveth power to the faint; and to them that have no might he increaseth strength.",
+        "WEB": "He gives power to the weak. He increases the strength of him who has no might.",
+        "RV1909": "El da esfuerzo al cansado, y multiplica las fuerzas al que no tiene ningunas."
+       },
+       "explain": {
+        "en": "God gives strength to the tired and power to the weak.",
+        "es": "Dios da fuerza al cansado y multiplica las fuerzas del que no tiene ninguna."
+       },
+       "context": {
+        "en": "The exiles were exhausted after decades away from home. Isaiah tells them God never grows tired.",
+        "es": "Los desterrados estaban agotados después de décadas lejos de casa. Isaías les dice que Dios nunca se cansa."
+       },
+       "apply": {
+        "en": "Admit to God where you are tired. That is where his strength begins.",
+        "es": "Reconoce ante Dios dónde estás cansado. Ahí empieza su fuerza."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 40,
+        "verseStart": 31,
+        "verseEnd": 31
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "But they that wait upon the Lord shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.",
+        "WEB": "But those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+        "RV1909": "Mas los que esperan á Jehová tendrán nuevas fuerzas; levantarán las alas como águilas; correrán, y no se cansarán; caminarán, y no se fatigarán."
+       },
+       "explain": {
+        "en": "Those who wait for the Lord renew their strength and rise up like eagles.",
+        "es": "Los que esperan en el Señor renuevan sus fuerzas y levantan alas como águilas."
+       },
+       "context": {
+        "en": "In Hebrew, \"to wait\" (qavah) is related to a cord pulled tight: waiting is an active, stretched hope.",
+        "es": "En hebreo, \"esperar\" (qavah) se relaciona con una cuerda tensa: esperar es una esperanza activa, estirada."
+       },
+       "apply": {
+        "en": "Wait actively today: offer five minutes of silence to God.",
+        "es": "Espera activamente hoy: ofrécele a Dios cinco minutos de silencio."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "According to Isaiah 40:31, what happens to those who wait for the Lord?",
+        "es": "Según Isaías 40:31, ¿qué les pasa a los que esperan en el Señor?"
+       },
+       "options": [
+        {
+         "en": "They are forgotten",
+         "es": "Son olvidados"
+        },
+        {
+         "en": "Their strength is renewed",
+         "es": "Renuevan sus fuerzas"
+        },
+        {
+         "en": "They stop needing God",
+         "es": "Dejan de necesitar a Dios"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "Waiting for God does not drain us. It fills us.",
+        "es": "Esperar en Dios no nos vacía. Nos llena."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "PSA",
+        "chapter": 130,
+        "verseStart": 5,
+        "verseEnd": 5
+       },
+       "scene": "scene_advent_wreath_01",
+       "text": {
+        "KJV": "I wait for the Lord, my soul doth wait, and in his word do I hope.",
+        "WEB": "I wait for Yahweh. My soul waits. I hope in his word.",
+        "RV1909": "Esperé yo á Jehová, esperó mi alma; en su palabra he esperado."
+       },
+       "explain": {
+        "en": "The psalmist waits for God with his whole soul, and leans on his word.",
+        "es": "El salmista espera en Dios con toda su alma, y se apoya en su palabra."
+       },
+       "context": {
+        "en": "Psalm 130 is a song of the pilgrims who went up to Jerusalem. It is prayed in the Church's evening prayer.",
+        "es": "El Salmo 130 es un canto de los peregrinos que subían a Jerusalén. Se reza en la oración de la tarde de la Iglesia."
+       },
+       "apply": {
+        "en": "Choose one word of today's reading to lean on until tomorrow.",
+        "es": "Elige una palabra de la lectura de hoy para apoyarte en ella hasta mañana."
+       }
+      }
+     ]
+    },
+    {
+     "day": 7,
+     "title": {
+      "en": "Come, Lord",
+      "es": "Ven, Señor"
+     },
+     "summary": {
+      "en": "Isaiah 64, Psalm 80, Revelation 22",
+      "es": "Isaías 64, Salmo 80, Apocalipsis 22"
+     },
+     "keyCard": 3,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 64,
+        "verseStart": 8,
+        "verseEnd": 8
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "But now, O Lord, thou art our father; we are the clay, and thou our potter; and we all are the work of thy hand.",
+        "WEB": "But now, Yahweh, you are our Father. We are the clay and you our potter. We all are the work of your hand.",
+        "RV1909": "Ahora pues, Jehová, tú eres nuestro padre; nosotros lodo, y tú el que nos formaste; así que obra de tus manos, todos nosotros."
+       },
+       "explain": {
+        "en": "We are the clay and God is the potter. We are all the work of his hands.",
+        "es": "Nosotros somos el barro y Dios es el alfarero. Todos somos obra de sus manos."
+       },
+       "context": {
+        "en": "This prayer comes from a people who had failed and knew it. Instead of hiding, they call God \"Father\".",
+        "es": "Esta oración viene de un pueblo que había fallado y lo sabía. En lugar de esconderse, llama a Dios \"Padre\"."
+       },
+       "apply": {
+        "en": "Offer God one part of your life to shape, as clay in his hands.",
+        "es": "Ofrece a Dios una parte de tu vida para que la moldee, como barro en sus manos."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "PSA",
+        "chapter": 80,
+        "verseStart": 3,
+        "verseEnd": 3
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "Turn us again, O God, and cause thy face to shine; and we shall be saved.",
+        "WEB": "Turn us again, God. Cause your face to shine, and we will be saved.",
+        "RV1909": "Oh Dios, haznos tornar; y haz resplandecer tu rostro, y seremos salvos."
+       },
+       "explain": {
+        "en": "A short, repeated prayer: turn us again, let your face shine, and we will be saved.",
+        "es": "Una oración breve y repetida: restáuranos, haz resplandecer tu rostro, y seremos salvos."
+       },
+       "context": {
+        "en": "This line repeats three times in Psalm 80, like a refrain. The Church prays this psalm in Advent.",
+        "es": "Esta línea se repite tres veces en el Salmo 80, como un estribillo. La Iglesia reza este salmo en Adviento."
+       },
+       "apply": {
+        "en": "Make this verse your prayer when you wake up tomorrow.",
+        "es": "Haz de este versículo tu oración al despertar mañana."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "In Isaiah 64:8, what are we compared to?",
+        "es": "En Isaías 64:8, ¿a qué se nos compara?"
+       },
+       "options": [
+        {
+         "en": "Clay in the potter's hands",
+         "es": "Barro en manos del alfarero"
+        },
+        {
+         "en": "Stones in a wall",
+         "es": "Piedras de un muro"
+        },
+        {
+         "en": "Sheep without a shepherd",
+         "es": "Ovejas sin pastor"
+        }
+       ],
+       "answer": 0,
+       "note": {
+        "en": "Clay cannot shape itself, but it can stay in the potter's hands.",
+        "es": "El barro no puede moldearse solo, pero puede quedarse en las manos del alfarero."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "REV",
+        "chapter": 22,
+        "verseStart": 20,
+        "verseEnd": 20
+       },
+       "scene": "scene_advent_wreath_01",
+       "text": {
+        "KJV": "He which testifieth these things saith, Surely I come quickly. Amen. Even so, come, Lord Jesus.",
+        "WEB": "He who testifies these things says, “Yes, I come quickly.” Amen! Yes, come, Lord Jesus.",
+        "RV1909": "El que da testimonio de estas cosas, dice: Ciertamente, vengo en breve. Amén, sea así. Ven, Señor Jesús."
+       },
+       "explain": {
+        "en": "The Bible ends with a promise and a prayer: \"I come quickly\" and \"Come, Lord Jesus\".",
+        "es": "La Biblia termina con una promesa y una oración: \"Vengo pronto\" y \"Ven, Señor Jesús\"."
+       },
+       "context": {
+        "en": "The first Christians prayed in Aramaic \"Maranatha\": Come, Lord. It is the oldest Advent prayer.",
+        "es": "Los primeros cristianos rezaban en arameo \"Maranatha\": Ven, Señor. Es la oración de Adviento más antigua."
+       },
+       "apply": {
+        "en": "Light a candle, or simply pause, and say: \"Come, Lord Jesus\".",
+        "es": "Enciende una vela, o simplemente detente, y di: \"Ven, Señor Jesús\"."
+       }
+      }
+     ]
+    },
+    {
+     "day": 8,
+     "title": {
+      "en": "A voice in the desert",
+      "es": "Una voz en el desierto"
+     },
+     "summary": {
+      "en": "Mark 1",
+      "es": "Marcos 1"
+     },
+     "keyCard": 0,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MRK",
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight.",
+        "WEB": "The voice of one crying in the wilderness, ‘Make ready the way of the Lord! Make his paths straight!’ ”",
+        "RV1909": "Voz del que clama en el desierto: Aparejad el camino del Señor; enderezad sus veredas."
+       },
+       "explain": {
+        "en": "Mark begins his Gospel with Isaiah's voice crying in the desert.",
+        "es": "Marcos empieza su Evangelio con la voz de Isaías que clama en el desierto."
+       },
+       "context": {
+        "en": "Mark has no Christmas story. His \"beginning of the Gospel\" is John in the desert, preparing hearts.",
+        "es": "Marcos no tiene relato de Navidad. Su \"principio del Evangelio\" es Juan en el desierto, preparando corazones."
+       },
+       "apply": {
+        "en": "Find a small \"desert\" today: a few minutes without your phone.",
+        "es": "Busca hoy un pequeño \"desierto\": unos minutos sin tu teléfono."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MRK",
+        "chapter": 1,
+        "verseStart": 4,
+        "verseEnd": 4
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "John did baptize in the wilderness, and preach the baptism of repentance for the remission of sins.",
+        "WEB": "John came baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins.",
+        "RV1909": "Bautizaba Juan en el desierto, y predicaba el bautismo del arrepentimiento para remisión de pecados."
+       },
+       "explain": {
+        "en": "John preached a baptism of repentance for the forgiveness of sins.",
+        "es": "Juan predicaba un bautismo de conversión para el perdón de los pecados."
+       },
+       "context": {
+        "en": "Repentance (metanoia) means a change of mind and direction, a turning around toward God.",
+        "es": "Conversión (metanoia) significa cambio de mente y de dirección, darse vuelta hacia Dios."
+       },
+       "apply": {
+        "en": "Advent is a good time for confession. Look for a time to go this month.",
+        "es": "El Adviento es un buen tiempo para confesarse. Busca un momento para ir este mes."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "What does the word \"repentance\" mean in the Bible?",
+        "es": "¿Qué significa la palabra \"conversión\" en la Biblia?"
+       },
+       "options": [
+        {
+         "en": "Feeling bad forever",
+         "es": "Sentirse mal para siempre"
+        },
+        {
+         "en": "Turning around toward God",
+         "es": "Darse vuelta hacia Dios"
+        },
+        {
+         "en": "Following stricter rules",
+         "es": "Cumplir reglas más estrictas"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "It is not about guilt. It is about direction.",
+        "es": "No se trata de culpa. Se trata de dirección."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MRK",
+        "chapter": 1,
+        "verseStart": 7,
+        "verseEnd": 7
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "And preached, saying, There cometh one mightier than I after me, the latchet of whose shoes I am not worthy to stoop down and unloose.",
+        "WEB": "He preached, saying, “After me comes he who is mightier than I, the thong of whose sandals I am not worthy to stoop down and loosen.",
+        "RV1909": "Y predicaba, diciendo: Viene tras mí el que es más poderoso que yo, al cual no soy digno de desatar encorvado la correa de sus zapatos."
+       },
+       "explain": {
+        "en": "John points away from himself: someone greater is coming.",
+        "es": "Juan se señala a sí mismo como menor: viene alguien más grande."
+       },
+       "context": {
+        "en": "Untying sandals was a slave's job. John says he is not worthy even of that.",
+        "es": "Desatar sandalias era tarea de esclavos. Juan dice que no es digno ni siquiera de eso."
+       },
+       "apply": {
+        "en": "Where can you make yourself smaller today so that Jesus can be seen?",
+        "es": "¿Dónde puedes hacerte más pequeño hoy para que se vea Jesús?"
+       }
+      }
+     ]
+    },
+    {
+     "day": 9,
+     "title": {
+      "en": "Make the paths straight",
+      "es": "Allanen los senderos"
+     },
+     "summary": {
+      "en": "Luke 3",
+      "es": "Lucas 3"
+     },
+     "keyCard": 1,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 3,
+        "verseStart": 4,
+        "verseEnd": 4
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "As it is written in the book of the words of Esaias the prophet, saying, The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight.",
+        "WEB": "As it is written in the book of the words of Isaiah the prophet, “The voice of one crying in the wilderness, ‘Make ready the way of the Lord. Make his paths straight.",
+        "RV1909": "Como está escrito en el libro de las palabras del profeta Isaías que dice: Voz del que clama en el desierto: Aparejad el camino del Señor, haced derechas sus sendas."
+       },
+       "explain": {
+        "en": "Luke also quotes Isaiah: prepare the way of the Lord, make his paths straight.",
+        "es": "Lucas también cita a Isaías: preparen el camino del Señor, enderecen sus sendas."
+       },
+       "context": {
+        "en": "Luke places John precisely in history (Luke 3:1-2): God enters real time, with real rulers and places.",
+        "es": "Lucas ubica a Juan con precisión en la historia (Lucas 3:1-2): Dios entra en el tiempo real, con gobernantes y lugares reales."
+       },
+       "apply": {
+        "en": "What is \"crooked\" in your week? Choose one thing to straighten.",
+        "es": "¿Qué está \"torcido\" en tu semana? Elige una cosa para enderezar."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 3,
+        "verseStart": 5,
+        "verseEnd": 6
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "Every valley shall be filled, and every mountain and hill shall be brought low; and the crooked shall be made straight, and the rough ways shall be made smooth; And all flesh shall see the salvation of God.",
+        "WEB": "Every valley will be filled. Every mountain and hill will be brought low. The crooked will become straight, and the rough ways smooth. All flesh will see God’s salvation.’ ”",
+        "RV1909": "Todo valle se henchirá, y bajaráse todo monte y collado; y los caminos torcidos serán enderezados, y los caminos ásperos allanados; Y verá toda carne la salvación de Dios."
+       },
+       "explain": {
+        "en": "Valleys filled, mountains lowered, and all people will see God's salvation.",
+        "es": "Los valles se rellenan, los montes se abajan, y toda carne verá la salvación de Dios."
+       },
+       "context": {
+        "en": "Only Luke continues the quote to \"all flesh\": salvation is for every nation, not one people.",
+        "es": "Solo Lucas continúa la cita hasta \"toda carne\": la salvación es para todos los pueblos, no para uno solo."
+       },
+       "apply": {
+        "en": "Pray today for someone who seems far from God.",
+        "es": "Reza hoy por alguien que parece lejos de Dios."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "In Luke 3, who will see God's salvation?",
+        "es": "En Lucas 3, ¿quién verá la salvación de Dios?"
+       },
+       "options": [
+        {
+         "en": "Only priests",
+         "es": "Solo los sacerdotes"
+        },
+        {
+         "en": "All people",
+         "es": "Toda carne, todas las personas"
+        },
+        {
+         "en": "Only those in Jerusalem",
+         "es": "Solo los de Jerusalén"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "Luke loves to show that Jesus comes for everyone, especially the forgotten.",
+        "es": "A Lucas le encanta mostrar que Jesús viene para todos, en especial para los olvidados."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 3,
+        "verseStart": 11,
+        "verseEnd": 11
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "He answereth and saith unto them, He that hath two coats, let him impart to him that hath none; and he that hath meat, let him do likewise.",
+        "WEB": "He answered them, “He who has two coats, let him give to him who has none. He who has food, let him do likewise.”",
+        "RV1909": "Y respondiendo, les dijo: El que tiene dos túnicas, dé al que no tiene; y el que tiene qué comer, haga lo mismo."
+       },
+       "explain": {
+        "en": "When the crowds ask \"what should we do?\", John gives a simple answer: share your coat and your food.",
+        "es": "Cuando la gente pregunta \"¿qué haremos?\", Juan da una respuesta sencilla: compartan su abrigo y su comida."
+       },
+       "context": {
+        "en": "John's preparation is very practical. Conversion shows in how we treat others.",
+        "es": "La preparación de Juan es muy práctica. La conversión se nota en cómo tratamos a los demás."
+       },
+       "apply": {
+        "en": "Give away one coat or some food this week.",
+        "es": "Regala un abrigo o algo de comida esta semana."
+       }
+      }
+     ]
+    },
+    {
+     "day": 10,
+     "title": {
+      "en": "Fruit of conversion",
+      "es": "Frutos de conversión"
+     },
+     "summary": {
+      "en": "Matthew 3",
+      "es": "Mateo 3"
+     },
+     "keyCard": 0,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MAT",
+        "chapter": 3,
+        "verseStart": 2,
+        "verseEnd": 2
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "And saying, Repent ye: for the kingdom of heaven is at hand.",
+        "WEB": "“Repent, for the Kingdom of Heaven is at hand!”",
+        "RV1909": "Y diciendo: Arrepentíos, que el reino de los cielos se ha acercado."
+       },
+       "explain": {
+        "en": "John's whole message in one line: repent, the kingdom of heaven is near.",
+        "es": "Todo el mensaje de Juan en una línea: conviértanse, el reino de los cielos está cerca."
+       },
+       "context": {
+        "en": "Jesus will begin his own preaching with the very same words (Matthew 4:17).",
+        "es": "Jesús empezará su propia predicación con las mismas palabras (Mateo 4:17)."
+       },
+       "apply": {
+        "en": "Where is God's kingdom near you today? Look for one sign of it.",
+        "es": "¿Dónde está cerca el reino de Dios hoy? Busca una señal."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MAT",
+        "chapter": 3,
+        "verseStart": 8,
+        "verseEnd": 8
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "Bring forth therefore fruits meet for repentance:",
+        "WEB": "Therefore produce fruit worthy of repentance!",
+        "RV1909": "Haced pues frutos dignos de arrepentimiento,"
+       },
+       "explain": {
+        "en": "Change is not only words: it bears fruit you can see.",
+        "es": "El cambio no es solo de palabras: da frutos que se ven."
+       },
+       "context": {
+        "en": "John spoke to religious leaders who trusted in being Abraham's children. God looks at the heart and its fruit.",
+        "es": "Juan hablaba a líderes religiosos que confiaban en ser hijos de Abraham. Dios mira el corazón y sus frutos."
+       },
+       "apply": {
+        "en": "Name one fruit you want to see in your life by Christmas.",
+        "es": "Nombra un fruto que quieres ver en tu vida para Navidad."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "What does John ask for as a sign of real conversion?",
+        "es": "¿Qué pide Juan como señal de una conversión verdadera?"
+       },
+       "options": [
+        {
+         "en": "Fruit that shows it",
+         "es": "Frutos que la demuestren"
+        },
+        {
+         "en": "A famous family name",
+         "es": "Un apellido importante"
+        },
+        {
+         "en": "Long prayers in public",
+         "es": "Oraciones largas en público"
+        }
+       ],
+       "answer": 0,
+       "note": {
+        "en": "A tree is known by its fruit. So is a heart.",
+        "es": "Al árbol se lo conoce por sus frutos. Al corazón también."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MAT",
+        "chapter": 3,
+        "verseStart": 11,
+        "verseEnd": 11
+       },
+       "scene": "scene_advent_wreath_01",
+       "text": {
+        "KJV": "I indeed baptize you with water unto repentance: but he that cometh after me is mightier than I, whose shoes I am not worthy to bear: he shall baptize you with the Holy Ghost, and with fire:",
+        "WEB": "I indeed baptize you in water for repentance, but he who comes after me is mightier than I, whose sandals I am not worthy to carry. He will baptize you in the Holy Spirit.",
+        "RV1909": "Yo á la verdad os bautizo en agua para arrepentimiento; mas el que viene tras mí, más poderoso es que yo; los zapatos del cual yo no soy digno de llevar; él os bautizará en Espíritu Santo y en fuego."
+       },
+       "explain": {
+        "en": "John baptizes with water. Jesus will baptize with the Holy Spirit and fire.",
+        "es": "Juan bautiza con agua. Jesús bautizará con Espíritu Santo y fuego."
+       },
+       "context": {
+        "en": "Fire in the Bible purifies and gives light. At Pentecost the Spirit comes as tongues of fire.",
+        "es": "El fuego en la Biblia purifica y da luz. En Pentecostés el Espíritu viene como lenguas de fuego."
+       },
+       "apply": {
+        "en": "Ask the Holy Spirit to light a fire in you for this Advent.",
+        "es": "Pídele al Espíritu Santo que encienda un fuego en ti en este Adviento."
+       }
+      }
+     ]
+    },
+    {
+     "day": 11,
+     "title": {
+      "en": "The Sun of justice",
+      "es": "El Sol de justicia"
+     },
+     "summary": {
+      "en": "Malachi 3 and 4, Luke 1",
+      "es": "Malaquías 3 y 4, Lucas 1"
+     },
+     "keyCard": 1,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MAL",
+        "chapter": 3,
+        "verseStart": 1,
+        "verseEnd": 1
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "Behold, I will send my messenger, and he shall prepare the way before me: and the Lord, whom ye seek, shall suddenly come to his temple, even the messenger of the covenant, whom ye delight in: behold, he shall come, saith the Lord of hosts.",
+        "WEB": "“Behold, I send my messenger, and he will prepare the way before me; and the Lord, whom you seek, will suddenly come to his temple; and the messenger of the covenant, whom you desire, behold, he comes!” says Yahweh of Armies.",
+        "RV1909": "He aquí, yo envío mi mensajero, el cual preparará el camino delante de mí: y luego vendrá á su templo el Señor á quien vosotros buscáis, y el ángel del pacto, á quien deseáis vosotros. He aquí viene, ha dicho Jehová de los ejércitos."
+       },
+       "explain": {
+        "en": "God promises to send a messenger ahead of him to prepare the way.",
+        "es": "Dios promete enviar un mensajero delante de él para preparar el camino."
+       },
+       "context": {
+        "en": "Malachi is the last book of the Old Testament in most Bibles. After him, four centuries of prophetic silence, until John.",
+        "es": "Malaquías es el último libro del Antiguo Testamento en la mayoría de las Biblias. Después de él, cuatro siglos de silencio profético, hasta Juan."
+       },
+       "apply": {
+        "en": "Thank God for someone who prepared the way of faith for you.",
+        "es": "Da gracias a Dios por alguien que te preparó el camino de la fe."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MAL",
+        "chapter": 4,
+        "verseStart": 2,
+        "verseEnd": 2
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "But unto you that fear my name shall the Sun of righteousness arise with healing in his wings; and ye shall go forth, and grow up as calves of the stall.",
+        "WEB": "But to you who fear my name shall the sun of righteousness arise with healing in its wings. You will go out, and leap like calves of the stall.",
+        "RV1909": "Mas á vosotros los que teméis mi nombre, nacerá el Sol de justicia, y en sus alas traerá salud: y saldréis, y saltaréis como becerros de la manada."
+       },
+       "explain": {
+        "en": "For those who honor God, the Sun of justice will rise with healing in its wings.",
+        "es": "Para los que temen a Dios, nacerá el Sol de justicia, y en sus alas traerá salvación."
+       },
+       "context": {
+        "en": "Christians have long read this \"Sun\" as Christ, born when the nights are longest in the north.",
+        "es": "Los cristianos han leído desde antiguo este \"Sol\" como Cristo, que nace cuando las noches son más largas en el norte."
+       },
+       "apply": {
+        "en": "Go outside at sunrise or sunset and pray this verse.",
+        "es": "Sal afuera al amanecer o al atardecer y reza este versículo."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "Who does the New Testament see as the messenger promised by Malachi?",
+        "es": "¿A quién ve el Nuevo Testamento como el mensajero prometido por Malaquías?"
+       },
+       "options": [
+        {
+         "en": "John the Baptist",
+         "es": "Juan el Bautista"
+        },
+        {
+         "en": "King Herod",
+         "es": "El rey Herodes"
+        },
+        {
+         "en": "Peter",
+         "es": "Pedro"
+        }
+       ],
+       "answer": 0,
+       "note": {
+        "en": "The angel says it to Zechariah: John will go before the Lord in the spirit of Elijah (Luke 1:17).",
+        "es": "El ángel se lo dice a Zacarías: Juan irá delante del Señor con el espíritu de Elías (Lucas 1:17)."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 17,
+        "verseEnd": 17
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "And he shall go before him in the spirit and power of Elias, to turn the hearts of the fathers to the children, and the disobedient to the wisdom of the just; to make ready a people prepared for the Lord.",
+        "WEB": "He will go before him in the spirit and power of Elijah, ‘to turn the hearts of the fathers to the children,’ and the disobedient to the wisdom of the just; to prepare a people prepared for the Lord.”",
+        "RV1909": "Porque él irá delante de él con el espíritu y virtud de Elías, para convertir los corazones de los padres á los hijos, y los rebeldes á la prudencia de los justos, para aparejar al Señor un pueblo apercibido."
+       },
+       "explain": {
+        "en": "John will turn hearts: parents to children, the disobedient to wisdom, to make a people ready.",
+        "es": "Juan volverá los corazones: de los padres a los hijos, de los rebeldes a la prudencia, para preparar un pueblo."
+       },
+       "context": {
+        "en": "These words echo the very last verses of Malachi (4:5-6). Luke ties the end of the Old Testament to the beginning of the New.",
+        "es": "Estas palabras retoman los últimos versículos de Malaquías (4:5-6). Lucas une el final del Antiguo Testamento con el comienzo del Nuevo."
+       },
+       "apply": {
+        "en": "Is there a family relationship that needs healing? Take one step toward it.",
+        "es": "¿Hay una relación familiar que necesita sanar? Da un paso hacia ella."
+       }
+      }
+     ]
+    },
+    {
+     "day": 12,
+     "title": {
+      "en": "A witness to the light",
+      "es": "Testigo de la luz"
+     },
+     "summary": {
+      "en": "John 1",
+      "es": "Juan 1"
+     },
+     "keyCard": 2,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "JHN",
+        "chapter": 1,
+        "verseStart": 6,
+        "verseEnd": 7
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "There was a man sent from God, whose name was John. The same came for a witness, to bear witness of the Light, that all men through him might believe.",
+        "WEB": "There came a man, sent from God, whose name was John. The same came as a witness, that he might testify about the light, that all might believe through him.",
+        "RV1909": "Fué un hombre enviado de Dios, el cual se llamaba Juan. Este vino por testimonio, para que diese testimonio de la luz, para que todos creyesen por él."
+       },
+       "explain": {
+        "en": "John was sent by God for one reason: to bear witness to the light so that all might believe.",
+        "es": "Juan fue enviado por Dios para una sola cosa: dar testimonio de la luz para que todos creyeran."
+       },
+       "context": {
+        "en": "The Gospel of John opens with the eternal Word, and then, suddenly, a man named John: eternity meets history.",
+        "es": "El Evangelio de Juan empieza con la Palabra eterna y, de pronto, un hombre llamado Juan: la eternidad se encuentra con la historia."
+       },
+       "apply": {
+        "en": "You are also sent to witness. Tell someone today one thing God has done for you.",
+        "es": "Tú también eres enviado a dar testimonio. Cuéntale hoy a alguien algo que Dios hizo por ti."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "JHN",
+        "chapter": 1,
+        "verseStart": 8,
+        "verseEnd": 8
+       },
+       "scene": "scene_advent_wreath_01",
+       "text": {
+        "KJV": "He was not that Light, but was sent to bear witness of that Light.",
+        "WEB": "He was not the light, but was sent that he might testify about the light.",
+        "RV1909": "No era él la luz, sino para que diese testimonio de la luz."
+       },
+       "explain": {
+        "en": "John was not the light himself. He came to point to the light.",
+        "es": "Juan no era la luz. Vino a señalar la luz."
+       },
+       "context": {
+        "en": "Some people in the first century followed John as if he were the Messiah. The Gospel gently corrects them.",
+        "es": "Algunos en el siglo primero seguían a Juan como si fuera el Mesías. El Evangelio los corrige con suavidad."
+       },
+       "apply": {
+        "en": "Is anything in your life pointing to yourself instead of to God? Turn it around.",
+        "es": "¿Hay algo en tu vida que te señala a ti en lugar de a Dios? Dale la vuelta."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "JHN",
+        "chapter": 1,
+        "verseStart": 29,
+        "verseEnd": 29
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "The next day John seeth Jesus coming unto him, and saith, Behold the Lamb of God, which taketh away the sin of the world.",
+        "WEB": "The next day, he saw Jesus coming to him, and said, “Behold, the Lamb of God, who takes away the sin of the world!",
+        "RV1909": "El siguiente día ve Juan á Jesús que venía á él, y dice: He aquí el Cordero de Dios, que quita el pecado del mundo."
+       },
+       "explain": {
+        "en": "John sees Jesus and says: here is the Lamb of God who takes away the sin of the world.",
+        "es": "Juan ve a Jesús y dice: he aquí el Cordero de Dios que quita el pecado del mundo."
+       },
+       "context": {
+        "en": "The lamb recalls the Passover lamb that saved Israel. These words are repeated at every Mass before Communion.",
+        "es": "El cordero recuerda al cordero de la Pascua que salvó a Israel. Estas palabras se repiten en cada Misa antes de la Comunión."
+       },
+       "apply": {
+        "en": "The next time you hear these words, remember John pointing to Jesus.",
+        "es": "La próxima vez que escuches estas palabras, recuerda a Juan señalando a Jesús."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "What does John call Jesus in John 1:29?",
+        "es": "¿Cómo llama Juan a Jesús en Juan 1:29?"
+       },
+       "options": [
+        {
+         "en": "The Lion of Judah",
+         "es": "El León de Judá"
+        },
+        {
+         "en": "The Lamb of God",
+         "es": "El Cordero de Dios"
+        },
+        {
+         "en": "The new Moses",
+         "es": "El nuevo Moisés"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "A lamb, not a conqueror: the one who comes gives his life.",
+        "es": "Un cordero, no un conquistador: el que viene da su vida."
+       }
+      }
+     ]
+    },
+    {
+     "day": 13,
+     "title": {
+      "en": "The desert will bloom",
+      "es": "El desierto florecerá"
+     },
+     "summary": {
+      "en": "Isaiah 35",
+      "es": "Isaías 35"
+     },
+     "keyCard": 0,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 35,
+        "verseStart": 1,
+        "verseEnd": 1
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "The wilderness and the solitary place shall be glad for them; and the desert shall rejoice, and blossom as the rose.",
+        "WEB": "The wilderness and the dry land will be glad. The desert will rejoice and blossom like a rose.",
+        "RV1909": "Alegrarse han el desierto y la soledad: el yermo se gozará, y florecerá como la rosa."
+       },
+       "explain": {
+        "en": "The dry land will rejoice and blossom like a rose.",
+        "es": "El desierto y la tierra seca se alegrarán, y florecerá como la rosa."
+       },
+       "context": {
+        "en": "Isaiah 35 is a song of return from exile: the road home through the desert becomes a garden.",
+        "es": "Isaías 35 es un canto de regreso del destierro: el camino a casa por el desierto se vuelve jardín."
+       },
+       "apply": {
+        "en": "Notice something beautiful today that you would usually walk past.",
+        "es": "Fíjate hoy en algo bello por lo que normalmente pasarías de largo."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 35,
+        "verseStart": 4,
+        "verseEnd": 4
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "Say to them that are of a fearful heart, Be strong, fear not: behold, your God will come with vengeance, even God with a recompence; he will come and save you.",
+        "WEB": "Tell those who have a fearful heart, “Be strong! Don’t be afraid! Behold, your God will come with vengeance, God’s retribution. He will come and save you.",
+        "RV1909": "Decid á los de corazón apocado: Confortaos, no temáis: he aquí que vuestro Dios viene con venganza, con pago; el mismo Dios vendrá, y os salvará."
+       },
+       "explain": {
+        "en": "To fearful hearts God says: be strong, do not fear, your God is coming to save you.",
+        "es": "A los de corazón apocado Dios dice: esfuércense, no teman, su Dios viene a salvarlos."
+       },
+       "context": {
+        "en": "\"Do not fear\" is one of the most repeated phrases in the Bible. The angels will say it again at Christmas.",
+        "es": "\"No teman\" es una de las frases más repetidas de la Biblia. Los ángeles la dirán otra vez en Navidad."
+       },
+       "apply": {
+        "en": "Name one fear and place it next to these words.",
+        "es": "Nombra un miedo y ponlo al lado de estas palabras."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 35,
+        "verseStart": 5,
+        "verseEnd": 6
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped. Then shall the lame man leap as an hart, and the tongue of the dumb sing: for in the wilderness shall waters break out, and streams in the desert.",
+        "WEB": "Then the eyes of the blind will be opened, and the ears of the deaf will be unstopped. Then the lame man will leap like a deer, and the tongue of the mute will sing; for waters will break out in the wilderness, and streams in the desert.",
+        "RV1909": "Entonces los ojos de los ciegos serán abiertos, y los oídos de los sordos se abrirán. Entonces el cojo saltará como un ciervo, y cantará la lengua del mudo; porque aguas serán cavadas en el desierto, y torrentes en la soledad."
+       },
+       "explain": {
+        "en": "The blind will see, the deaf will hear, the lame will leap and the mute will sing.",
+        "es": "Los ciegos verán, los sordos oirán, el cojo saltará y la lengua del mudo cantará."
+       },
+       "context": {
+        "en": "Jesus will use these very signs to answer John the Baptist's question (Matthew 11:5).",
+        "es": "Jesús usará estas mismas señales para responder la pregunta de Juan el Bautista (Mateo 11:5)."
+       },
+       "apply": {
+        "en": "Pray for someone who is sick by name.",
+        "es": "Reza por una persona enferma por su nombre."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "What happens to the desert in Isaiah 35?",
+        "es": "¿Qué le pasa al desierto en Isaías 35?"
+       },
+       "options": [
+        {
+         "en": "It burns",
+         "es": "Se quema"
+        },
+        {
+         "en": "It blossoms with joy",
+         "es": "Florece con alegría"
+        },
+        {
+         "en": "It becomes a sea",
+         "es": "Se convierte en mar"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "Where God comes, even dry places come alive.",
+        "es": "Donde Dios llega, hasta lo seco revive."
+       }
+      }
+     ]
+    },
+    {
+     "day": 14,
+     "title": {
+      "en": "Rejoice always",
+      "es": "Alégrense siempre"
+     },
+     "summary": {
+      "en": "Philippians 4",
+      "es": "Filipenses 4"
+     },
+     "keyCard": 0,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "PHP",
+        "chapter": 4,
+        "verseStart": 4,
+        "verseEnd": 4
+       },
+       "scene": "scene_advent_wreath_01",
+       "text": {
+        "KJV": "Rejoice in the Lord alway: and again I say, Rejoice.",
+        "WEB": "Rejoice in the Lord always! Again I will say, “Rejoice!”",
+        "RV1909": "Gozaos en el Señor siempre: otra vez digo: Que os gocéis."
+       },
+       "explain": {
+        "en": "Paul repeats it twice: rejoice in the Lord always.",
+        "es": "Pablo lo repite dos veces: alégrense siempre en el Señor."
+       },
+       "context": {
+        "en": "The third Sunday of Advent is called Gaudete, \"rejoice\", from this verse. That is why the third candle is rose.",
+        "es": "El tercer domingo de Adviento se llama Gaudete, \"alégrense\", por este versículo. Por eso la tercera vela es rosa."
+       },
+       "apply": {
+        "en": "Write down three gifts from God this week.",
+        "es": "Anota tres regalos de Dios de esta semana."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "PHP",
+        "chapter": 4,
+        "verseStart": 5,
+        "verseEnd": 5
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "Let your moderation be known unto all men. The Lord is at hand.",
+        "WEB": "Let your gentleness be known to all men. The Lord is at hand.",
+        "RV1909": "Vuestra modestia sea conocida de todos los hombres. El Señor está cerca."
+       },
+       "explain": {
+        "en": "Let your gentleness be known to everyone, because the Lord is near.",
+        "es": "Que su bondad sea conocida por todos, porque el Señor está cerca."
+       },
+       "context": {
+        "en": "Paul wrote this letter from prison. His joy did not depend on his circumstances.",
+        "es": "Pablo escribió esta carta desde la cárcel. Su alegría no dependía de sus circunstancias."
+       },
+       "apply": {
+        "en": "Be noticeably gentle with one person today.",
+        "es": "Sé notablemente amable con una persona hoy."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "Where did Paul write \"rejoice always\" from?",
+        "es": "¿Desde dónde escribió Pablo \"alégrense siempre\"?"
+       },
+       "options": [
+        {
+         "en": "From a palace",
+         "es": "Desde un palacio"
+        },
+        {
+         "en": "From prison",
+         "es": "Desde la cárcel"
+        },
+        {
+         "en": "From a feast",
+         "es": "Desde una fiesta"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "Christian joy is not the absence of trouble. It is the presence of the Lord.",
+        "es": "La alegría cristiana no es la ausencia de problemas. Es la presencia del Señor."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "PHP",
+        "chapter": 4,
+        "verseStart": 6,
+        "verseEnd": 6
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.",
+        "WEB": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.",
+        "RV1909": "Por nada estéis afanosos; sino sean notorias vuestras peticiones delante de Dios en toda oración y ruego, con hacimiento de gracias."
+       },
+       "explain": {
+        "en": "Do not be anxious about anything: bring everything to God in prayer, with thanksgiving.",
+        "es": "No se inquieten por nada: presenten todo a Dios en oración, con acción de gracias."
+       },
+       "context": {
+        "en": "The next verse promises that God's peace, beyond understanding, will guard our hearts.",
+        "es": "El versículo siguiente promete que la paz de Dios, que supera todo entendimiento, guardará nuestros corazones."
+       },
+       "apply": {
+        "en": "Turn one worry into a prayer, and add one thank you.",
+        "es": "Convierte una preocupación en oración, y agrega un gracias."
+       }
+      }
+     ]
+    },
+    {
+     "day": 15,
+     "title": {
+      "en": "God sings over you",
+      "es": "Dios canta por ti"
+     },
+     "summary": {
+      "en": "Zephaniah 3, Isaiah 12",
+      "es": "Sofonías 3, Isaías 12"
+     },
+     "keyCard": 1,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ZEP",
+        "chapter": 3,
+        "verseStart": 14,
+        "verseEnd": 14
+       },
+       "scene": "scene_advent_wreath_01",
+       "text": {
+        "KJV": "Sing, O daughter of Zion; shout, O Israel; be glad and rejoice with all the heart, O daughter of Jerusalem.",
+        "WEB": "Sing, daughter of Zion! Shout, Israel! Be glad and rejoice with all your heart, daughter of Jerusalem.",
+        "RV1909": "Canta, oh hija de Sión: da voces de júbilo, oh Israel; gózate y regocíjate de todo corazón, hija de Jerusalem."
+       },
+       "explain": {
+        "en": "Sing, shout, rejoice with all your heart, daughter of Zion!",
+        "es": "¡Canta, da voces de júbilo, alégrate de todo corazón, hija de Sion!"
+       },
+       "context": {
+        "en": "\"Daughter of Zion\" is Jerusalem, God's people. The Church also sees Mary in this joyful daughter.",
+        "es": "\"Hija de Sion\" es Jerusalén, el pueblo de Dios. La Iglesia también ve a María en esta hija alegre."
+       },
+       "apply": {
+        "en": "Sing or listen to an Advent song today.",
+        "es": "Canta o escucha hoy una canción de Adviento."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ZEP",
+        "chapter": 3,
+        "verseStart": 17,
+        "verseEnd": 17
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "The Lord thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing.",
+        "WEB": "Yahweh, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing.",
+        "RV1909": "Jehová en medio de ti, poderoso, él salvará; gozaráse sobre ti con alegría, callará de amor, se regocijará sobre ti con cantar."
+       },
+       "explain": {
+        "en": "God is in your midst. He rejoices over you with joy and sings over you.",
+        "es": "Dios está en medio de ti. Se gozará sobre ti con alegría y se regocijará sobre ti con cánticos."
+       },
+       "context": {
+        "en": "Zephaniah mostly announced judgment, but his book ends with this tender picture of a God who sings.",
+        "es": "Sofonías anunció sobre todo juicio, pero su libro termina con esta imagen tierna de un Dios que canta."
+       },
+       "apply": {
+        "en": "Imagine God rejoicing over you. Stay with that for one minute.",
+        "es": "Imagina a Dios alegrándose por ti. Quédate con eso un minuto."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "What does God do over his people in Zephaniah 3:17?",
+        "es": "¿Qué hace Dios sobre su pueblo en Sofonías 3:17?"
+       },
+       "options": [
+        {
+         "en": "He keeps a list of faults",
+         "es": "Lleva una lista de faltas"
+        },
+        {
+         "en": "He rejoices and sings",
+         "es": "Se alegra y canta"
+        },
+        {
+         "en": "He stays silent",
+         "es": "Se queda en silencio"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "Before we sing to God, God sings over us.",
+        "es": "Antes de que cantemos a Dios, Dios canta sobre nosotros."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 12,
+        "verseStart": 2,
+        "verseEnd": 2
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "Behold, God is my salvation; I will trust, and not be afraid: for the Lord Jehovah is my strength and my song; he also is become my salvation.",
+        "WEB": "Behold, God is my salvation. I will trust, and will not be afraid; for Yah, Yahweh, is my strength and song; and he has become my salvation.”",
+        "RV1909": "He aquí Dios es salud mía; aseguraréme, y no temeré; porque mi fortaleza y mi canción es JAH Jehová, el cual ha sido salud para mí."
+       },
+       "explain": {
+        "en": "God is my salvation; I will trust and not be afraid.",
+        "es": "Dios es mi salvación; confiaré y no temeré."
+       },
+       "context": {
+        "en": "The name Jesus (Yeshua) means \"the Lord saves\". This verse almost spells his name.",
+        "es": "El nombre Jesús (Yeshúa) significa \"el Señor salva\". Este versículo casi deletrea su nombre."
+       },
+       "apply": {
+        "en": "Say the name of Jesus slowly, as a prayer.",
+        "es": "Di despacio el nombre de Jesús, como oración."
+       }
+      }
+     ]
+    },
+    {
+     "day": 16,
+     "title": {
+      "en": "Good news to the poor",
+      "es": "Buenas noticias a los pobres"
+     },
+     "summary": {
+      "en": "Isaiah 61, Luke 4",
+      "es": "Isaías 61, Lucas 4"
+     },
+     "keyCard": 0,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 61,
+        "verseStart": 1,
+        "verseEnd": 1
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "The Spirit of the Lord God is upon me; because the Lord hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound;",
+        "WEB": "The Lord Yahweh’s Spirit is on me, because Yahweh has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound,",
+        "RV1909": "El espíritu del Señor Jehová es sobre mí, porque me ungió Jehová; hame enviado á predicar buenas nuevas á los abatidos, á vendar á los quebrantados de corazón, á publicar libertad á los cautivos, y á los presos abertura de la cárcel;"
+       },
+       "explain": {
+        "en": "The Spirit of the Lord anoints someone to bring good news to the poor, heal the brokenhearted and free captives.",
+        "es": "El Espíritu del Señor unge a alguien para dar buenas noticias a los pobres, sanar a los quebrantados y liberar a los cautivos."
+       },
+       "context": {
+        "en": "\"Anointed\" is Messiah in Hebrew and Christ in Greek. This is a job description for the Messiah.",
+        "es": "\"Ungido\" es Mesías en hebreo y Cristo en griego. Esta es la descripción del trabajo del Mesías."
+       },
+       "apply": {
+        "en": "Who is poor or brokenhearted near you? Bring them a bit of good news.",
+        "es": "¿Quién está pobre o quebrantado cerca de ti? Llévale un poco de buenas noticias."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 61,
+        "verseStart": 10,
+        "verseEnd": 10
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "I will greatly rejoice in the Lord, my soul shall be joyful in my God; for he hath clothed me with the garments of salvation, he hath covered me with the robe of righteousness, as a bridegroom decketh himself with ornaments, and as a bride adorneth herself with her jewels.",
+        "WEB": "I will greatly rejoice in Yahweh! My soul will be joyful in my God, for he has clothed me with the garments of salvation. He has covered me with the robe of righteousness, as a bridegroom decks himself with a garland and as a bride adorns herself with her jewels.",
+        "RV1909": "En gran manera me gozaré en Jehová, mi alma se alegrará en mi Dios; porque me vistió de vestidos de salud, rodeóme de manto de justicia, como á novio me atavió, y como á novia compuesta de sus joyas."
+       },
+       "explain": {
+        "en": "I rejoice in the Lord: he has clothed me with salvation, like a bride and groom for their wedding.",
+        "es": "Me gozo en el Señor: me vistió con vestiduras de salvación, como a un novio y una novia para su boda."
+       },
+       "context": {
+        "en": "Isaiah uses wedding images for God's love for his people. Jesus will call himself the bridegroom.",
+        "es": "Isaías usa imágenes de boda para el amor de Dios por su pueblo. Jesús se llamará a sí mismo el esposo."
+       },
+       "apply": {
+        "en": "Thank God for one way he has \"clothed\" you with dignity.",
+        "es": "Agradece a Dios una manera en que te \"vistió\" de dignidad."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 4,
+        "verseStart": 21,
+        "verseEnd": 21
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "And he began to say unto them, This day is this scripture fulfilled in your ears.",
+        "WEB": "He began to tell them, “Today, this Scripture has been fulfilled in your hearing.”",
+        "RV1909": "Y comenzó á decirles: Hoy se ha cumplido esta Escritura en vuestros oídos."
+       },
+       "explain": {
+        "en": "Jesus reads Isaiah 61 in his hometown synagogue and says: today this is fulfilled.",
+        "es": "Jesús lee Isaías 61 en la sinagoga de su pueblo y dice: hoy se cumple esto."
+       },
+       "context": {
+        "en": "This is Jesus' first public sermon in Luke, in Nazareth, the town where the angel had visited Mary.",
+        "es": "Es la primera predicación pública de Jesús en Lucas, en Nazaret, el pueblo donde el ángel había visitado a María."
+       },
+       "apply": {
+        "en": "God's promises are for today, not only for someday. Which one do you need today?",
+        "es": "Las promesas de Dios son para hoy, no solo para algún día. ¿Cuál necesitas hoy?"
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "What does Jesus say after reading Isaiah 61?",
+        "es": "¿Qué dice Jesús después de leer Isaías 61?"
+       },
+       "options": [
+        {
+         "en": "This will happen in a thousand years",
+         "es": "Esto pasará dentro de mil años"
+        },
+        {
+         "en": "Today this is fulfilled",
+         "es": "Hoy se cumple esta Escritura"
+        },
+        {
+         "en": "This is only a poem",
+         "es": "Esto es solo un poema"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "In Jesus, the waiting of the prophets becomes \"today\".",
+        "es": "En Jesús, la espera de los profetas se vuelve \"hoy\"."
+       }
+      }
+     ]
+    },
+    {
+     "day": 17,
+     "title": {
+      "en": "Are you the one?",
+      "es": "¿Eres tú el que había de venir?"
+     },
+     "summary": {
+      "en": "Matthew 11",
+      "es": "Mateo 11"
+     },
+     "keyCard": 1,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MAT",
+        "chapter": 11,
+        "verseStart": 3,
+        "verseEnd": 3
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "And said unto him, Art thou he that should come, or do we look for another?",
+        "WEB": "And said to him, “Are you he who comes, or should we look for another?”",
+        "RV1909": "Diciendo: ¿Eres tú aquél que había de venir, ó esperaremos á otro?"
+       },
+       "explain": {
+        "en": "From prison, John sends a question to Jesus: are you the one, or should we wait for another?",
+        "es": "Desde la cárcel, Juan envía una pregunta a Jesús: ¿eres tú el que había de venir, o esperaremos a otro?"
+       },
+       "context": {
+        "en": "Even the great prophet had doubts in the dark. Jesus does not scold him.",
+        "es": "Hasta el gran profeta tuvo dudas en la oscuridad. Jesús no lo reprende."
+       },
+       "apply": {
+        "en": "Bring your honest questions to Jesus. He can hold them.",
+        "es": "Lleva a Jesús tus preguntas honestas. Él puede recibirlas."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MAT",
+        "chapter": 11,
+        "verseStart": 5,
+        "verseEnd": 5
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "The blind receive their sight, and the lame walk, the lepers are cleansed, and the deaf hear, the dead are raised up, and the poor have the gospel preached to them.",
+        "WEB": "The blind receive their sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised up, and the poor have good news preached to them.",
+        "RV1909": "Los ciegos ven, y los cojos andan; los leprosos son limpiados, y los sordos oyen; los muertos son resucitados, y á los pobres es anunciado el evangelio."
+       },
+       "explain": {
+        "en": "Jesus answers with what is happening: the blind see, the lame walk, the poor hear good news.",
+        "es": "Jesús responde con lo que está pasando: los ciegos ven, los cojos andan, a los pobres se les anuncia el evangelio."
+       },
+       "context": {
+        "en": "These are the signs from Isaiah 35 and 61. Jesus lets John connect the dots himself.",
+        "es": "Son las señales de Isaías 35 y 61. Jesús deja que Juan una los puntos por sí mismo."
+       },
+       "apply": {
+        "en": "Look back on this year: where have you seen Jesus at work?",
+        "es": "Mira este año hacia atrás: ¿dónde viste a Jesús obrar?"
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "How does Jesus answer John's question?",
+        "es": "¿Cómo responde Jesús la pregunta de Juan?"
+       },
+       "options": [
+        {
+         "en": "He points to what he is doing, as the prophets foretold",
+         "es": "Señala lo que está haciendo, como anunciaron los profetas"
+        },
+        {
+         "en": "He ignores the question",
+         "es": "Ignora la pregunta"
+        },
+        {
+         "en": "He sends John a letter of rebuke",
+         "es": "Le manda a Juan una carta de reproche"
+        }
+       ],
+       "answer": 0,
+       "note": {
+        "en": "Jesus answers doubt with Scripture and with signs of mercy.",
+        "es": "Jesús responde a la duda con la Escritura y con señales de misericordia."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MAT",
+        "chapter": 11,
+        "verseStart": 6,
+        "verseEnd": 6
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "And blessed is he, whosoever shall not be offended in me.",
+        "WEB": "Blessed is he who finds no occasion for stumbling in me.”",
+        "RV1909": "Y bienaventurado es el que no fuere escandalizado en mí."
+       },
+       "explain": {
+        "en": "Blessed is the one who does not stumble because of me.",
+        "es": "Bienaventurado el que no halle tropiezo en mí."
+       },
+       "context": {
+        "en": "People expected a powerful Messiah. A humble one, born in a stable, could be a stumbling block.",
+        "es": "La gente esperaba un Mesías poderoso. Uno humilde, nacido en un establo, podía ser piedra de tropiezo."
+       },
+       "apply": {
+        "en": "What about God's way surprises or bothers you? Tell him plainly.",
+        "es": "¿Qué de la manera de obrar de Dios te sorprende o te molesta? Díselo con sencillez."
+       }
+      }
+     ]
+    },
+    {
+     "day": 18,
+     "title": {
+      "en": "The Annunciation",
+      "es": "La Anunciación"
+     },
+     "summary": {
+      "en": "Luke 1:26-35",
+      "es": "Lucas 1:26-35"
+     },
+     "keyCard": 0,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 28,
+        "verseEnd": 28
+       },
+       "scene": "scene_nazareth_window_01",
+       "text": {
+        "KJV": "And the angel came in unto her, and said, Hail, thou that art highly favoured, the Lord is with thee: blessed art thou among women.",
+        "WEB": "Having come in, the angel said to her, “Rejoice, you highly favored one! The Lord is with you. Blessed are you among women!”",
+        "RV1909": "Y entrando el ángel á donde estaba, dijo, ¡Salve, muy favorecida! el Señor es contigo: bendita tú entre las mujeres."
+       },
+       "explain": {
+        "en": "The angel greets Mary: rejoice, full of grace, the Lord is with you.",
+        "es": "El ángel saluda a María: alégrate, llena de gracia, el Señor está contigo."
+       },
+       "context": {
+        "en": "Gabriel's greeting \"chaire\" also means \"rejoice\", echoing Zephaniah 3:14. These words begin the Hail Mary.",
+        "es": "El saludo de Gabriel, \"jaire\", también significa \"alégrate\", como en Sofonías 3:14. Con estas palabras empieza el Avemaría."
+       },
+       "apply": {
+        "en": "Pray a Hail Mary slowly today, thinking about this moment.",
+        "es": "Reza hoy un Avemaría despacio, pensando en este momento."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 30,
+        "verseEnd": 31
+       },
+       "scene": "scene_nazareth_window_01",
+       "text": {
+        "KJV": "And the angel said unto her, Fear not, Mary: for thou hast found favour with God. And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS.",
+        "WEB": "The angel said to her, “Don’t be afraid, Mary, for you have found favor with God. Behold, you will conceive in your womb and give birth to a son, and shall name him ‘Jesus.’",
+        "RV1909": "Entonces el ángel le dijo: María, no temas, porque has hallado gracia cerca de Dios. Y he aquí, concebirás en tu seno, y parirás un hijo, y llamarás su nombre JESUS."
+       },
+       "explain": {
+        "en": "Do not be afraid, Mary. You will conceive and bear a son, and name him Jesus.",
+        "es": "No temas, María. Concebirás y darás a luz un hijo, y le pondrás por nombre Jesús."
+       },
+       "context": {
+        "en": "God's great plan happens in a small village of Galilee, to a young woman no one in Jerusalem knew.",
+        "es": "El gran plan de Dios ocurre en una pequeña aldea de Galilea, a una joven que nadie en Jerusalén conocía."
+       },
+       "apply": {
+        "en": "God also works in the small places of your life. Look for him there today.",
+        "es": "Dios también obra en los lugares pequeños de tu vida. Búscalo ahí hoy."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "What is the first thing the angel tells Mary after greeting her?",
+        "es": "¿Qué es lo primero que el ángel le dice a María después de saludarla?"
+       },
+       "options": [
+        {
+         "en": "Do not be afraid",
+         "es": "No temas"
+        },
+        {
+         "en": "Leave Nazareth",
+         "es": "Deja Nazaret"
+        },
+        {
+         "en": "Prove your faith",
+         "es": "Demuestra tu fe"
+        }
+       ],
+       "answer": 0,
+       "note": {
+        "en": "Again: \"do not fear\". Every great call of God begins with peace.",
+        "es": "Otra vez: \"no temas\". Todo gran llamado de Dios empieza con paz."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 35,
+        "verseEnd": 35
+       },
+       "scene": "scene_nazareth_window_01",
+       "text": {
+        "KJV": "And the angel answered and said unto her, The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee: therefore also that holy thing which shall be born of thee shall be called the Son of God.",
+        "WEB": "The angel answered her, “The Holy Spirit will come on you, and the power of the Most High will overshadow you. Therefore also the holy one who is born from you will be called the Son of God.",
+        "RV1909": "Y respondiendo el ángel le dijo: El Espíritu Santo vendrá sobre ti, y la virtud del Altísimo te hará sombra; por lo cual también lo Santo que nacerá, será llamado Hijo de Dios."
+       },
+       "explain": {
+        "en": "The Holy Spirit will come upon you, and the power of the Most High will overshadow you.",
+        "es": "El Espíritu Santo vendrá sobre ti, y la virtud del Altísimo te hará sombra."
+       },
+       "context": {
+        "en": "\"Overshadow\" recalls the cloud of God's presence covering the tent in the desert (Exodus 40:35). Mary becomes the new dwelling of God.",
+        "es": "\"Hacer sombra\" recuerda la nube de la presencia de Dios que cubría la tienda en el desierto (Éxodo 40:35). María se vuelve la nueva morada de Dios."
+       },
+       "apply": {
+        "en": "Ask the Holy Spirit to make room for Jesus in you this Christmas.",
+        "es": "Pídele al Espíritu Santo que haga lugar para Jesús en ti esta Navidad."
+       }
+      }
+     ]
+    },
+    {
+     "day": 19,
+     "title": {
+      "en": "Let it be done",
+      "es": "Hágase en mí"
+     },
+     "summary": {
+      "en": "Luke 1:36-38",
+      "es": "Lucas 1:36-38"
+     },
+     "keyCard": 1,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 37,
+        "verseEnd": 37
+       },
+       "scene": "scene_nazareth_window_01",
+       "text": {
+        "KJV": "For with God nothing shall be impossible.",
+        "WEB": "For nothing spoken by God is impossible.”",
+        "RV1909": "Porque ninguna cosa es imposible para Dios."
+       },
+       "explain": {
+        "en": "Nothing is impossible for God.",
+        "es": "Nada hay imposible para Dios."
+       },
+       "context": {
+        "en": "The angel gives Mary a sign: her elderly relative Elizabeth is expecting a child.",
+        "es": "El ángel le da a María una señal: su pariente Isabel, ya mayor, espera un hijo."
+       },
+       "apply": {
+        "en": "What feels impossible to you right now? Write it down and give it to God.",
+        "es": "¿Qué te parece imposible ahora? Escríbelo y entrégaselo a Dios."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 38,
+        "verseEnd": 38
+       },
+       "scene": "scene_nazareth_window_01",
+       "text": {
+        "KJV": "And Mary said, Behold the handmaid of the Lord; be it unto me according to thy word. And the angel departed from her.",
+        "WEB": "Mary said, “Behold, the servant of the Lord; let it be done to me according to your word.” The angel departed from her.",
+        "RV1909": "Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella."
+       },
+       "explain": {
+        "en": "Mary answers: I am the servant of the Lord; let it be done to me according to your word.",
+        "es": "María responde: he aquí la sierva del Señor; hágase en mí según tu palabra."
+       },
+       "context": {
+        "en": "Mary's \"yes\" (her fiat) is free. God waits for a human answer before entering the world.",
+        "es": "El \"sí\" de María (su fiat) es libre. Dios espera una respuesta humana antes de entrar en el mundo."
+       },
+       "apply": {
+        "en": "Say your own \"yes\" to God about one concrete thing today.",
+        "es": "Di tu propio \"sí\" a Dios sobre una cosa concreta hoy."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "How does Mary answer the angel?",
+        "es": "¿Cómo responde María al ángel?"
+       },
+       "options": [
+        {
+         "en": "She asks for more time",
+         "es": "Pide más tiempo"
+        },
+        {
+         "en": "She says yes to God's word",
+         "es": "Dice que sí a la palabra de Dios"
+        },
+        {
+         "en": "She refuses",
+         "es": "Se niega"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "Mary asked a sincere question (verse 34), then gave a full yes. Faith can do both.",
+        "es": "María hizo una pregunta sincera (versículo 34) y luego dio un sí completo. La fe puede hacer las dos cosas."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 45,
+        "verseEnd": 45
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "And blessed is she that believed: for there shall be a performance of those things which were told her from the Lord.",
+        "WEB": "Blessed is she who believed, for there will be a fulfillment of the things which have been spoken to her from the Lord!”",
+        "RV1909": "Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor."
+       },
+       "explain": {
+        "en": "Blessed is she who believed that God's promise would be fulfilled.",
+        "es": "Bienaventurada la que creyó que se cumplirá lo que le fue dicho de parte del Señor."
+       },
+       "context": {
+        "en": "Elizabeth says this to Mary. In contrast, Zechariah doubted the angel and was left mute (Luke 1:20).",
+        "es": "Isabel se lo dice a María. En contraste, Zacarías dudó del ángel y quedó mudo (Lucas 1:20)."
+       },
+       "apply": {
+        "en": "Which promise of God are you being invited to believe this week?",
+        "es": "¿Qué promesa de Dios estás invitado a creer esta semana?"
+       }
+      }
+     ]
+    },
+    {
+     "day": 20,
+     "title": {
+      "en": "The Visitation",
+      "es": "La Visitación"
+     },
+     "summary": {
+      "en": "Luke 1:39-45",
+      "es": "Lucas 1:39-45"
+     },
+     "keyCard": 1,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 39,
+        "verseEnd": 40
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "And Mary arose in those days, and went into the hill country with haste, into a city of Juda; And entered into the house of Zacharias, and saluted Elisabeth.",
+        "WEB": "Mary arose in those days and went into the hill country with haste, into a city of Judah, and entered into the house of Zacharias and greeted Elizabeth.",
+        "RV1909": "En aquellos días levantándose María, fué á la montaña con priesa, á una ciudad de Judá; Y entró en casa de Zacarías, y saludó á Elisabet."
+       },
+       "explain": {
+        "en": "Mary sets out in haste to the hill country to visit Elizabeth.",
+        "es": "María se levanta y va de prisa a la montaña a visitar a Isabel."
+       },
+       "context": {
+        "en": "The trip from Nazareth to the hills of Judea was over 100 km. Mary's first reaction to grace is to serve.",
+        "es": "El viaje de Nazaret a las montañas de Judea era de más de 100 km. La primera reacción de María ante la gracia es servir."
+       },
+       "apply": {
+        "en": "Visit or call someone who is alone this week.",
+        "es": "Visita o llama esta semana a alguien que está solo."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 41,
+        "verseEnd": 42
+       },
+       "scene": "scene_nazareth_window_01",
+       "text": {
+        "KJV": "And it came to pass, that, when Elisabeth heard the salutation of Mary, the babe leaped in her womb; and Elisabeth was filled with the Holy Ghost: And she spake out with a loud voice, and said, Blessed art thou among women, and blessed is the fruit of thy womb.",
+        "WEB": "When Elizabeth heard Mary’s greeting, the baby leaped in her womb; and Elizabeth was filled with the Holy Spirit. She called out with a loud voice and said, “Blessed are you among women, and blessed is the fruit of your womb!",
+        "RV1909": "Y aconteció, que como oyó Elisabet la salutación de María, la criatura saltó en su vientre; y Elisabet fué llena del Espíritu Santo, Y exclamó á gran voz, y dijo: Bendita tú entre las mujeres, y bendito el fruto de tu vientre."
+       },
+       "explain": {
+        "en": "When Mary greets her, the baby leaps in Elizabeth's womb, and Elizabeth, filled with the Spirit, blesses Mary and her child.",
+        "es": "Cuando María la saluda, la criatura salta en el vientre de Isabel, e Isabel, llena del Espíritu, bendice a María y a su hijo."
+       },
+       "context": {
+        "en": "John recognizes Jesus before either is born. Elizabeth's words became the second part of the Hail Mary.",
+        "es": "Juan reconoce a Jesús antes de que ninguno haya nacido. Las palabras de Isabel son la segunda parte del Avemaría."
+       },
+       "apply": {
+        "en": "Bless someone today out loud, with a sincere word.",
+        "es": "Bendice hoy a alguien en voz alta, con una palabra sincera."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "What happens when Mary greets Elizabeth?",
+        "es": "¿Qué pasa cuando María saluda a Isabel?"
+       },
+       "options": [
+        {
+         "en": "The baby in Elizabeth's womb leaps for joy",
+         "es": "El niño salta de alegría en el vientre de Isabel"
+        },
+        {
+         "en": "Elizabeth sends her away",
+         "es": "Isabel la despide"
+        },
+        {
+         "en": "An angel appears",
+         "es": "Aparece un ángel"
+        }
+       ],
+       "answer": 0,
+       "note": {
+        "en": "When Mary arrives, she brings Jesus, and joy comes with him.",
+        "es": "Cuando María llega, lleva a Jesús, y con él llega la alegría."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 43,
+        "verseEnd": 43
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "And whence is this to me, that the mother of my Lord should come to me?",
+        "WEB": "Why am I so favored, that the mother of my Lord should come to me?",
+        "RV1909": "¿Y de dónde esto á mí, que la madre de mi Señor venga á mí?"
+       },
+       "explain": {
+        "en": "Elizabeth asks: why is this granted to me, that the mother of my Lord should come to me?",
+        "es": "Isabel pregunta: ¿de dónde a mí esto, que la madre de mi Señor venga a mí?"
+       },
+       "context": {
+        "en": "Elizabeth calls Mary \"mother of my Lord\". The early Church later confessed Mary as Mother of God (Council of Ephesus, 431).",
+        "es": "Isabel llama a María \"madre de mi Señor\". La Iglesia antigua confesó luego a María como Madre de Dios (Concilio de Éfeso, 431)."
+       },
+       "apply": {
+        "en": "Ask Mary to bring Jesus to your home this Christmas.",
+        "es": "Pídele a María que lleve a Jesús a tu casa esta Navidad."
+       }
+      }
+     ]
+    },
+    {
+     "day": 21,
+     "title": {
+      "en": "The Magnificat",
+      "es": "El Magníficat"
+     },
+     "summary": {
+      "en": "Luke 1:46-53",
+      "es": "Lucas 1:46-53"
+     },
+     "keyCard": 0,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 46,
+        "verseEnd": 47
+       },
+       "scene": "scene_nazareth_window_01",
+       "text": {
+        "KJV": "And Mary said, My soul doth magnify the Lord, And my spirit hath rejoiced in God my Saviour.",
+        "WEB": "Mary said, “My soul magnifies the Lord. My spirit has rejoiced in God my Savior,",
+        "RV1909": "Entonces María dijo: engrandece mi alma al Señor; Y mi espíritu se alegró en Dios mi Salvador."
+       },
+       "explain": {
+        "en": "Mary's soul magnifies the Lord, and her spirit rejoices in God her Savior.",
+        "es": "El alma de María engrandece al Señor, y su espíritu se alegra en Dios su Salvador."
+       },
+       "context": {
+        "en": "Mary's song is woven from the Old Testament, especially Hannah's song (1 Samuel 2). She knew Scripture by heart.",
+        "es": "El canto de María está tejido con el Antiguo Testamento, en especial el canto de Ana (1 Samuel 2). María conocía la Escritura de memoria."
+       },
+       "apply": {
+        "en": "Make God bigger today: tell him one great thing he has done.",
+        "es": "Engrandece hoy a Dios: dile una cosa grande que hizo."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 49,
+        "verseEnd": 49
+       },
+       "scene": "scene_advent_wreath_01",
+       "text": {
+        "KJV": "For he that is mighty hath done to me great things; and holy is his name.",
+        "WEB": "For he who is mighty has done great things for me. Holy is his name.",
+        "RV1909": "Porque me ha hecho grandes cosas el Poderoso; y santo es su nombre."
+       },
+       "explain": {
+        "en": "The Mighty One has done great things for me, and holy is his name.",
+        "es": "El Poderoso me ha hecho grandes cosas, y santo es su nombre."
+       },
+       "context": {
+        "en": "Mary does not boast of herself. Everything great in her story comes from God.",
+        "es": "María no se jacta de sí misma. Todo lo grande de su historia viene de Dios."
+       },
+       "apply": {
+        "en": "List three great things God has done for you this year.",
+        "es": "Haz una lista de tres cosas grandes que Dios hizo por ti este año."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "Whom does Mary praise in the Magnificat?",
+        "es": "¿A quién alaba María en el Magníficat?"
+       },
+       "options": [
+        {
+         "en": "Herself, for being chosen",
+         "es": "A sí misma, por ser elegida"
+        },
+        {
+         "en": "God, her Savior",
+         "es": "A Dios, su Salvador"
+        },
+        {
+         "en": "King Herod",
+         "es": "Al rey Herodes"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "The Church prays the Magnificat every evening, joining Mary's praise.",
+        "es": "La Iglesia reza el Magníficat todas las tardes, uniéndose a la alabanza de María."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 52,
+        "verseEnd": 53
+       },
+       "scene": "scene_wilderness_dawn_01",
+       "text": {
+        "KJV": "He hath put down the mighty from their seats, and exalted them of low degree. He hath filled the hungry with good things; and the rich he hath sent empty away.",
+        "WEB": "He has put down princes from their thrones, and has exalted the lowly. He has filled the hungry with good things. He has sent the rich away empty.",
+        "RV1909": "Quitó los poderosos de los tronos, y levantó á los humildes. A los hambrientos hinchió de bienes; y á los ricos envió vacíos."
+       },
+       "explain": {
+        "en": "God brings down the powerful and lifts up the lowly; he fills the hungry and sends the rich away empty.",
+        "es": "Dios derriba a los poderosos y exalta a los humildes; a los hambrientos llena de bienes y a los ricos despide vacíos."
+       },
+       "context": {
+        "en": "Mary sings of a great reversal. God's kingdom turns the world's values upside down.",
+        "es": "María canta un gran vuelco. El reino de Dios da vuelta los valores del mundo."
+       },
+       "apply": {
+        "en": "Do something this week for someone who is hungry.",
+        "es": "Haz algo esta semana por alguien que tiene hambre."
+       }
+      }
+     ]
+    },
+    {
+     "day": 22,
+     "title": {
+      "en": "Joseph, the just man",
+      "es": "José, el hombre justo"
+     },
+     "summary": {
+      "en": "Matthew 1:18-24",
+      "es": "Mateo 1:18-24"
+     },
+     "keyCard": 1,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MAT",
+        "chapter": 1,
+        "verseStart": 19,
+        "verseEnd": 19
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "Then Joseph her husband, being a just man, and not willing to make her a publick example, was minded to put her away privily.",
+        "WEB": "Joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly.",
+        "RV1909": "Y José su marido, como era justo, y no quisiese infamarla, quiso dejarla secretamente."
+       },
+       "explain": {
+        "en": "Joseph, a just man, did not want to shame Mary, and planned to separate from her quietly.",
+        "es": "José, que era justo, no quería exponer a María a la vergüenza, y pensó dejarla en secreto."
+       },
+       "context": {
+        "en": "Joseph's justice is full of mercy. He looks for a way to protect Mary even before he understands.",
+        "es": "La justicia de José está llena de misericordia. Busca proteger a María incluso antes de entender."
+       },
+       "apply": {
+        "en": "Is there someone you could protect from shame or gossip? Do it quietly.",
+        "es": "¿Hay alguien a quien podrías proteger de la vergüenza o del chisme? Hazlo en silencio."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MAT",
+        "chapter": 1,
+        "verseStart": 20,
+        "verseEnd": 20
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "But while he thought on these things, behold, the angel of the Lord appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost.",
+        "WEB": "But when he thought about these things, behold, an angel of the Lord appeared to him in a dream, saying, “Joseph, son of David, don’t be afraid to take to yourself Mary, your wife, for that which is conceived in her is of the Holy Spirit.",
+        "RV1909": "Y pensando él en esto, he aquí el ángel del Señor le aparece en sueños, diciendo: José, hijo de David, no temas de recibir á María tu mujer, porque lo que en ella es engendrado, del Espíritu Santo es."
+       },
+       "explain": {
+        "en": "In a dream an angel tells him: Joseph, son of David, do not be afraid to take Mary as your wife.",
+        "es": "En sueños un ángel le dice: José, hijo de David, no temas recibir a María tu esposa."
+       },
+       "context": {
+        "en": "Through Joseph, Jesus legally belongs to the house of David, as the prophets foretold.",
+        "es": "Por José, Jesús pertenece legalmente a la casa de David, como anunciaron los profetas."
+       },
+       "apply": {
+        "en": "Ask Saint Joseph to help you trust God when plans change.",
+        "es": "Pídele a San José que te ayude a confiar en Dios cuando cambian los planes."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "How does Joseph respond when he wakes up?",
+        "es": "¿Cómo responde José cuando despierta?"
+       },
+       "options": [
+        {
+         "en": "He argues with the angel",
+         "es": "Discute con el ángel"
+        },
+        {
+         "en": "He does what the angel commanded",
+         "es": "Hace lo que el ángel le mandó"
+        },
+        {
+         "en": "He leaves for Egypt alone",
+         "es": "Se va solo a Egipto"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "Joseph never speaks a word in the Gospels. His faith is in what he does.",
+        "es": "José no dice ni una palabra en los Evangelios. Su fe está en lo que hace."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "MAT",
+        "chapter": 1,
+        "verseStart": 24,
+        "verseEnd": 24
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "Then Joseph being raised from sleep did as the angel of the Lord had bidden him, and took unto him his wife:",
+        "WEB": "Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself;",
+        "RV1909": "Y despertando José del sueño, hizo como el ángel del Señor le había mandado, y recibió á su mujer."
+       },
+       "explain": {
+        "en": "Joseph woke up and did what the angel had commanded.",
+        "es": "José despertó del sueño e hizo como el ángel le había mandado."
+       },
+       "context": {
+        "en": "Silent, prompt obedience: Joseph will do the same when he takes the family to Egypt and back.",
+        "es": "Obediencia silenciosa y pronta: José hará lo mismo cuando lleve a la familia a Egipto y de regreso."
+       },
+       "apply": {
+        "en": "What has God already asked you to do? Do it today, without waiting.",
+        "es": "¿Qué te pidió ya Dios que hagas? Hazlo hoy, sin esperar."
+       }
+      }
+     ]
+    },
+    {
+     "day": 23,
+     "title": {
+      "en": "The dawn from on high",
+      "es": "La aurora de lo alto"
+     },
+     "summary": {
+      "en": "Luke 1, Isaiah 9",
+      "es": "Lucas 1, Isaías 9"
+     },
+     "keyCard": 1,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 68,
+        "verseEnd": 68
+       },
+       "scene": "scene_advent_wreath_01",
+       "text": {
+        "KJV": "Blessed be the Lord God of Israel; for he hath visited and redeemed his people,",
+        "WEB": "“Blessed be the Lord, the God of Israel, for he has visited and redeemed his people;",
+        "RV1909": "Bendito el Señor Dios de Israel, que ha visitado y hecho redención á su pueblo,"
+       },
+       "explain": {
+        "en": "Zechariah, who had been mute, blesses God: he has visited and redeemed his people.",
+        "es": "Zacarías, que había estado mudo, bendice a Dios: ha visitado y redimido a su pueblo."
+       },
+       "context": {
+        "en": "This song, the Benedictus, is prayed by the Church every morning.",
+        "es": "Este canto, el Benedictus, lo reza la Iglesia todas las mañanas."
+       },
+       "apply": {
+        "en": "Start tomorrow morning by blessing God before anything else.",
+        "es": "Empieza mañana bendiciendo a Dios antes que nada."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 1,
+        "verseStart": 78,
+        "verseEnd": 79
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "Through the tender mercy of our God; whereby the dayspring from on high hath visited us, To give light to them that sit in darkness and in the shadow of death, to guide our feet into the way of peace.",
+        "WEB": "Because of the tender mercy of our God, by which the dawn from on high will visit us, to shine on those who sit in darkness and the shadow of death; to guide our feet into the way of peace.”",
+        "RV1909": "Por las entrañas de misericordia de nuestro Dios, con que nos visitó de lo alto el Oriente, Para dar luz á los que habitan en tinieblas y en sombra de muerte; para encaminar nuestros pies por camino de paz."
+       },
+       "explain": {
+        "en": "Through God's tender mercy, the dawn from on high will visit us, to shine on those in darkness and guide our feet into peace.",
+        "es": "Por la entrañable misericordia de Dios, nos visitará la aurora de lo alto, para dar luz a los que están en tinieblas y guiar nuestros pies por camino de paz."
+       },
+       "context": {
+        "en": "These verses join the whole route: the light of Isaiah 9, the Sun of Malachi 4, and the path of peace.",
+        "es": "Estos versículos unen todo el camino: la luz de Isaías 9, el Sol de Malaquías 4 y el camino de paz."
+       },
+       "apply": {
+        "en": "Where do your feet need to be guided into peace? Ask for it.",
+        "es": "¿Dónde necesitan tus pies ser guiados a la paz? Pídelo."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "What does Zechariah call the coming Messiah?",
+        "es": "¿Cómo llama Zacarías al Mesías que viene?"
+       },
+       "options": [
+        {
+         "en": "The dawn from on high",
+         "es": "La aurora de lo alto"
+        },
+        {
+         "en": "The storm of God",
+         "es": "La tormenta de Dios"
+        },
+        {
+         "en": "A new temple",
+         "es": "Un templo nuevo"
+        }
+       ],
+       "answer": 0,
+       "note": {
+        "en": "Tomorrow night the dawn arrives, in a stable in Bethlehem.",
+        "es": "Mañana a la noche llega la aurora, en un establo de Belén."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "ISA",
+        "chapter": 9,
+        "verseStart": 6,
+        "verseEnd": 6
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+        "WEB": "For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
+        "RV1909": "Porque un niño nos es nacido, hijo nos es dado; y el principado sobre su hombro: y llamaráse su nombre Admirable, Consejero, Dios fuerte, Padre eterno, Príncipe de paz."
+       },
+       "explain": {
+        "en": "We return to the promise of the first week: a child is born to us.",
+        "es": "Volvemos a la promesa de la primera semana: un niño nos ha nacido."
+       },
+       "context": {
+        "en": "Everything the prophets waited for is about to arrive, small and silent.",
+        "es": "Todo lo que esperaron los profetas está por llegar, pequeño y silencioso."
+       },
+       "apply": {
+        "en": "Prepare a place at home for the nativity scene, or for a moment of prayer tomorrow.",
+        "es": "Prepara en casa un lugar para el pesebre, o para un momento de oración mañana."
+       }
+      }
+     ]
+    },
+    {
+     "day": 24,
+     "title": {
+      "en": "In the manger",
+      "es": "En el pesebre"
+     },
+     "summary": {
+      "en": "Luke 2:1-20",
+      "es": "Lucas 2:1-20"
+     },
+     "keyCard": 2,
+     "cards": [
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 2,
+        "verseStart": 7,
+        "verseEnd": 7
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.",
+        "WEB": "She gave birth to her firstborn son. She wrapped him in bands of cloth, and laid him in a feeding trough, because there was no room for them in the inn.",
+        "RV1909": "Y parió á su hijo primogénito, y le envolvió en pañales, y acostóle en un pesebre, porque no había lugar para ellos en el mesón."
+       },
+       "explain": {
+        "en": "Mary gave birth to her firstborn son, wrapped him in cloths and laid him in a manger, because there was no room at the inn.",
+        "es": "María dio a luz a su hijo primogénito, lo envolvió en pañales y lo acostó en un pesebre, porque no había lugar en el mesón."
+       },
+       "context": {
+        "en": "A manger is a feeding trough for animals. Bethlehem means \"house of bread\": the Bread of Life is laid where animals eat.",
+        "es": "Un pesebre es un comedero de animales. Belén significa \"casa del pan\": el Pan de Vida es puesto donde comen los animales."
+       },
+       "apply": {
+        "en": "Make room for Jesus tonight, even if it is just a quiet minute.",
+        "es": "Hazle lugar a Jesús esta noche, aunque sea un minuto de silencio."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 2,
+        "verseStart": 10,
+        "verseEnd": 11
+       },
+       "scene": "scene_shepherds_field_night_01",
+       "text": {
+        "KJV": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+        "WEB": "The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people. For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
+        "RV1909": "Mas el ángel les dijo: No temáis; porque he aquí os doy nuevas de gran gozo, que será para todo el pueblo: Que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor."
+       },
+       "explain": {
+        "en": "The angel tells the shepherds: do not be afraid, I bring good news of great joy for all people. A Savior is born.",
+        "es": "El ángel dice a los pastores: no teman, les traigo nuevas de gran gozo para todo el pueblo. Les ha nacido un Salvador."
+       },
+       "context": {
+        "en": "The first to hear the news are shepherds, people on the edge of society, keeping watch at night.",
+        "es": "Los primeros en oír la noticia son pastores, gente al margen de la sociedad, que velaban de noche."
+       },
+       "apply": {
+        "en": "Share this good news with one person today.",
+        "es": "Comparte esta buena noticia con una persona hoy."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 2,
+        "verseStart": 14,
+        "verseEnd": 14
+       },
+       "scene": "scene_bethlehem_night_01",
+       "text": {
+        "KJV": "Glory to God in the highest, and on earth peace, good will toward men.",
+        "WEB": "“Glory to God in the highest, on earth peace, good will toward men.”",
+        "RV1909": "Gloria en las alturas á Dios, y en la tierra paz, buena voluntad para con los hombres."
+       },
+       "explain": {
+        "en": "Glory to God in the highest, and on earth peace to people of good will.",
+        "es": "Gloria a Dios en las alturas, y en la tierra paz a los hombres de buena voluntad."
+       },
+       "context": {
+        "en": "The angels' song opens the Gloria we sing at Mass. Heaven and earth meet in a stable.",
+        "es": "El canto de los ángeles abre el Gloria que cantamos en Misa. Cielo y tierra se encuentran en un establo."
+       },
+       "apply": {
+        "en": "Sing or pray the Gloria tonight.",
+        "es": "Canta o reza el Gloria esta noche."
+       }
+      },
+      {
+       "type": "choice",
+       "question": {
+        "en": "Who were the first to hear that Jesus was born?",
+        "es": "¿Quiénes fueron los primeros en oír que Jesús había nacido?"
+       },
+       "options": [
+        {
+         "en": "The priests in the Temple",
+         "es": "Los sacerdotes del Templo"
+        },
+        {
+         "en": "The shepherds keeping watch at night",
+         "es": "Los pastores que velaban de noche"
+        },
+        {
+         "en": "King Herod",
+         "es": "El rey Herodes"
+        }
+       ],
+       "answer": 1,
+       "note": {
+        "en": "The route began with \"stay awake\". The shepherds were awake, and they were the first to see.",
+        "es": "El camino empezó con \"velen\". Los pastores estaban despiertos, y fueron los primeros en ver."
+       }
+      },
+      {
+       "type": "verse",
+       "ref": {
+        "book": "LUK",
+        "chapter": 2,
+        "verseStart": 19,
+        "verseEnd": 19
+       },
+       "scene": "scene_bethlehem_stable_day_01",
+       "text": {
+        "KJV": "But Mary kept all these things, and pondered them in her heart.",
+        "WEB": "But Mary kept all these sayings, pondering them in her heart.",
+        "RV1909": "Mas María guardaba todas estas cosas, confiriéndolas en su corazón."
+       },
+       "explain": {
+        "en": "Mary kept all these things, pondering them in her heart.",
+        "es": "María guardaba todas estas cosas, meditándolas en su corazón."
+       },
+       "context": {
+        "en": "Mary is the model of how to read Scripture: keep it, and turn it over in the heart.",
+        "es": "María es el modelo de cómo leer la Escritura: guardarla y darle vueltas en el corazón."
+       },
+       "apply": {
+        "en": "Which verse from these 24 days will you keep in your heart? Save it.",
+        "es": "¿Qué versículo de estos 24 días vas a guardar en tu corazón? Guárdalo."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

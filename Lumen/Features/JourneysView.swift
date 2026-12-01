@@ -130,7 +130,11 @@ struct JourneyMap: View {
         return CGPoint(x: width * (0.5 + 0.27 * sin(i * 1.15)), y: 80 + i * spacing)
     }
 
+    private var isBethlehem: Bool { journey.terrain == "bethlehem" }
+
     private var groundColors: [Color] {
+        // Advent: a night road under the star, down to the stable.
+        if isBethlehem { return [Color(hex: 0x1F2A47), Color(hex: 0x27344F), Color(hex: 0x283651)] }
         switch terrain {
         case .sea: return [Brand.Palette.aqua, Brand.Palette.teal.opacity(0.55), Brand.Palette.sage]
         case .desert: return [Color(hex: 0xF5E3C0), Color(hex: 0xEBD3A6), Color(hex: 0xE2C392)]
@@ -146,10 +150,27 @@ struct JourneyMap: View {
                 ArtLayer(name: Art.journeyCover(journey.asset)) {
                     ZStack {
                         LinearGradient(colors: groundColors, startPoint: .top, endPoint: .bottom)
+                        if isBethlehem { StarfieldPlaceholder(seed: journey.totalDays) }
                         PaperGrainPlaceholder()
                     }
                 }
                 .frame(width: w, height: height)
+
+                // The destination painting sits at the end of the path, under the last nodes.
+                if Art.exists(Art.journeyDestination(journey.asset)) {
+                    Image(Art.journeyDestination(journey.asset))
+                        .resizable()
+                        .aspectRatio(contentMode: .fill)
+                        .frame(width: w, height: w * 16 / 9)
+                        .clipped()
+                        .mask {
+                            LinearGradient(stops: [.init(color: .clear, location: 0),
+                                                   .init(color: .black, location: 0.18)],
+                                           startPoint: .top, endPoint: .bottom)
+                        }
+                        .offset(y: height - w * 16 / 9)
+                        .accessibilityHidden(true)
+                }
 
                 // The path
                 Path { path in
@@ -225,5 +246,26 @@ struct JourneyMap: View {
         }
         .buttonStyle(.plain)
         .accessibilityLabel(Text("\(Copy.dayN.f(lang, day)). \(title ?? ""). \(isDone ? Copy.a11yNodeDone(lang) : (isCurrent ? Copy.a11yNodeCurrent(lang) : Copy.a11yNodeLocked(lang)))"))
+    }
+}
+
+/// Small soft stars for the Advent night map, deterministic so they stay put.
+private struct StarfieldPlaceholder: View {
+    let seed: Int
+
+    var body: some View {
+        Canvas { context, size in
+            var random = SeededRandom(seed: seed)
+            let count = Int(size.height / 14)
+            for _ in 0..<count {
+                let x = CGFloat(random.next()) * size.width
+                let y = CGFloat(random.next()) * size.height
+                let r = 0.8 + CGFloat(random.next()) * 1.6
+                let alpha = 0.35 + random.next() * 0.5
+                context.fill(Path(ellipseIn: CGRect(x: x - r, y: y - r, width: r * 2, height: r * 2)),
+                             with: .color(Brand.Palette.goldSoft.opacity(alpha)))
+            }
+        }
+        .allowsHitTesting(false)
     }
 }

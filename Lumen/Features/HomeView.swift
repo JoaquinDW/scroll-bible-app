@@ -36,6 +36,14 @@ struct HomeView: View {
         case .golden: config.name = "scene_meadow_golden_01"
         case .day, .dawn: config.name = "scene_meadow_day_01"
         }
+        // On the Advent Journey the sheep waits by the stable in Bethlehem.
+        if profile.currentJourneyID == Advent.journeyID {
+            switch config.mood {
+            case .night: config.name = Art.sceneStableNight
+            case .day, .dawn, .golden: config.name = Art.sceneStableDay
+            case .dusk: break
+            }
+        }
         return config
     }
 
@@ -111,9 +119,47 @@ struct HomeView: View {
         .padding(.top, 8)
     }
 
+    private var showsAdventInvite: Bool {
+        Advent.isInSeason() && profile.currentJourneyID != Advent.journeyID
+            && ContentStore.shared.journey(Advent.journeyID) != nil
+    }
+
+    private var adventInvite: some View {
+        Button {
+            profile.currentJourneyID = Advent.journeyID
+            router.tab = 1
+        } label: {
+            HStack(spacing: 12) {
+                Image(systemName: "star.fill")
+                    .font(.system(size: 16, weight: .semibold))
+                    .foregroundStyle(Brand.Palette.gold)
+                    .frame(width: 36, height: 36)
+                    .background(Circle().fill(Brand.Palette.night))
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(Copy.adventInviteTitle(lang))
+                        .font(Brand.Fonts.headline)
+                        .foregroundStyle(Brand.Palette.petrol)
+                    Text(Copy.adventInviteBody(lang))
+                        .font(Brand.Fonts.caption)
+                        .foregroundStyle(Brand.Palette.petrolSoft)
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.right")
+                    .font(.system(size: 13, weight: .semibold))
+                    .foregroundStyle(Brand.Palette.petrolSoft)
+            }
+            .frame(minHeight: 44)
+        }
+        .buttonStyle(.plain)
+    }
+
     @ViewBuilder
     private var actionCard: some View {
         VStack(alignment: .leading, spacing: 12) {
+            if showsAdventInvite, profile.status != .lost {
+                adventInvite
+                Divider().overlay(Brand.Palette.petrol.opacity(0.08))
+            }
             switch profile.status {
             case .lost:
                 Text(Copy.lostTitle.f(lang, profile.displaySheepName))
