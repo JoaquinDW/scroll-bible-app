@@ -119,6 +119,13 @@ enum Copy {
     static let notQuite = LText("Not quite. Have another look.", "Casi. Míralo otra vez.")
     static let checkMissingTitle = LText("Which word is missing?", "¿Qué palabra falta?")
     static let checkOrderTitle = LText("Tap the verses in order", "Toca los versículos en orden")
+    static let studyCrossTag = LText("Cross references", "Referencias cruzadas")
+    static let studyCrossTitle = LText("Where else Scripture says this", "Dónde más lo dice la Escritura")
+    static let studyWordTag = LText("Go deeper", "Para profundizar")
+    static let studyWordTitle = LText("A word in Hebrew", "Una palabra en hebreo")
+    static let studyPapalTag = LText("Words of the Popes", "Palabras de los Papas")
+    static let studyPapalRead = LText("Read the full text", "Leer el texto completo")
+    static let studyPapalNote = LText("Quoted word for word from the official text published on vatican.va.", "Cita textual del texto oficial publicado en vatican.va.")
 
     // MARK: Completion
     static let doneTitle = LText("The light grew today", "La luz creció hoy")

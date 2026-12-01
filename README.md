@@ -29,7 +29,7 @@ Release builds keep the entitlement on the Simulator only until Apple approves t
 | Welcome, onboarding (language, translation, goal, daily time, reminder, name your sheep, invite, plan) | `Features/OnboardingFlow.swift` |
 | Soft paywall (annual + weekly placeholders, daily session always free) | `Features/PaywallView.swift` |
 | Home (sheep, today's light, session card, streak pill, current Journey) | `Features/HomeView.swift` |
-| Daily session, "Understand it", three check types | `Features/SessionFlow.swift` |
+| Daily session, "Understand it", a comprehension check, study cards (cross references, a Hebrew word, words of the Popes) | `Features/SessionFlow.swift` |
 | Completion and reward | `Features/CompletionView.swift` |
 | Lost sheep / streak recovery | `Features/HomeView.swift` (`LostSheepView`) |
 | Journeys map | `Features/JourneysView.swift` |
