@@ -7,6 +7,8 @@ enum Brand {
     static let name = "Lumen"
     static let urlScheme = "lumen"
     static let supportEmail = "hello@example.com"
+    /// Added to shared verses so a friend can find the app. Set to nil to leave the link out.
+    static let appStoreURL: URL? = URL(string: "https://apps.apple.com/app/id6838902800")
 
     enum Palette {
         // Paper and surfaces (never pure white)
