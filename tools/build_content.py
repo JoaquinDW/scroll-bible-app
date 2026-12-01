@@ -6,7 +6,9 @@ Usage: python3 tools/build_content.py <KJV.json> <SpaRV.json> <web_json_dir>
   web_json_dir          : npm package `world-english-bible` (package/json)
 
 Scripture text is never typed by hand: it is always pulled from the source files.
-Explanations and questions below are study aids written for Lumen (denomination-neutral).
+Explanations and questions below are study aids written for Lumen.
+Cross references pull their Scripture text from the same sources. Papal quotes are copied
+verbatim from the official texts on vatican.va, with source and link; never paraphrase or invent one.
 To add a licensed translation later, add another loader and another key in `text`.
 """
 import json, re, sys, os
@@ -33,9 +35,17 @@ def clean(t):
     t = re.sub(r"\s+", " ", t).strip()
     return t
 
+# Lumen code -> (scrollmapper name, WEB file name)
+BOOKS = {
+ "PSA": ("Psalms", "Psalms"), "JHN": ("John", "John"), "EZK": ("Ezekiel", "Ezekiel"), "REV": ("Revelation of John", "Revelation"),
+ "ISA": ("Isaiah", "Isaiah"), "EXO": ("Exodus", "Exodus"), "1KI": ("I Kings", "1 Kings"), "MAT": ("Matthew", "Matthew"),
+ "1PE": ("I Peter", "1 Peter"), "MIC": ("Micah", "Micah"), "MRK": ("Mark", "Mark"), "LUK": ("Luke", "Luke"),
+}
+
 def text(book, ch, v1, v2):
     out = {}
-    for key, fn in (("KJV", lambda v: KJV[book][ch][v]), ("WEB", lambda v: web(book, ch, v)), ("RV1909", lambda v: RV[book][ch][v])):
+    web_book = next((w for n, w in BOOKS.values() if n == book), book)
+    for key, fn in (("KJV", lambda v: KJV[book][ch][v]), ("WEB", lambda v: web(web_book, ch, v)), ("RV1909", lambda v: RV[book][ch][v])):
         s = clean(" ".join(fn(v) for v in range(v1, v2 + 1)))
         for _ in range(3): s = (TITLE if key == "RV1909" else TITLE_EN).sub("", s)
         first = s.split(" ")[0]
@@ -67,8 +77,39 @@ def order(ch, vs):
     return {"type": "order", "ref": {"book": "PSA", "chapter": ch, "verseStart": vs[0], "verseEnd": vs[-1]},
             "pieces": [text("Psalms", ch, v, v) for v in vs]}
 
+# ---------------------------------------------------------------- Study cards
+# Cross references: the linked Scripture text is pulled from the sources like every other verse.
+def tidy(t):
+    # A verse cut out of a longer speech can carry half of a quotation pair, or end on ':' or ';'.
+    if t.count("“") > t.count("”"): t = t.replace("“", "", t.count("“") - t.count("”"))
+    if t.count("”") > t.count("“"): t = t[::-1].replace("”", "", t.count("”") - t.count("“"))[::-1]
+    return re.sub(r"[;:,]$", ".", t.strip())
+
+def xref(code, ch, v1, v2, note):
+    return {"ref": {"book": code, "chapter": ch, "verseStart": v1, "verseEnd": v2},
+            "text": {k: tidy(v) for k, v in text(BOOKS[code][0], ch, v1, v2).items()}, "note": note}
+
+def cross(ch, v1, v2, links):
+    return {"type": "crossRef", "ref": {"book": "PSA", "chapter": ch, "verseStart": v1, "verseEnd": v2}, "links": links}
+
+def word(ch, v, original, translit, gloss, body):
+    return {"type": "wordStudy", "ref": {"book": "PSA", "chapter": ch, "verseStart": v, "verseEnd": v},
+            "word": {"original": original, "transliteration": translit, "gloss": gloss, "body": body}}
+
+# Words of the Popes. RULE: every quote is copied verbatim from the official English and Spanish
+# texts on vatican.va, and carries its source and link. Never paraphrase, never invent.
+# A day with no fitting papal text simply has no papal card.
+POPES = {"benedict": L("Benedict XVI", "Benedicto XVI"), "jp2": L("John Paul II", "Juan Pablo II"), "francis": L("Francis", "Francisco")}
+def papal(ch, v1, v2, pope, en, es, source, url_en):
+    url_es = url_en.replace("/en/", "/es/")
+    return {"type": "papal", "ref": {"book": "PSA", "chapter": ch, "verseStart": v1, "verseEnd": v2},
+            "quote": {"pope": POPES[pope], "text": L(en, es), "source": source, "url": L(url_en, url_es)}}
+
+VAT = "https://www.vatican.va/content/"
+
 days = []
 def day(title, summary, key, cards):
+    assert cards[key]["type"] == "verse", (title, key)
     days.append({"day": len(days) + 1, "title": title, "summary": summary, "keyCard": key, "cards": cards})
 
 # ---------------------------------------------------------------- Day 1
@@ -85,7 +126,9 @@ day(L("The Shepherd", "El Pastor"), L("Psalm 23", "Salmo 23"), 0, [
   L("God renews the psalmist's inner life and guides him along good paths, because that is who God is.", "Dios renueva la vida interior del salmista y lo guía por buenos caminos, porque así es Dios."),
   L("\"For his name's sake\" means the guidance rests on God's own character, not on how well the sheep performs.", "\"Por amor de su nombre\" significa que la guía descansa en el carácter de Dios, no en lo bien que lo haga la oveja."),
   L("Ask for guidance on one decision in front of you.", "Pide guía para una decisión que tienes por delante.")),
- missing(23,1,{"KJV":"shepherd","WEB":"shepherd","RV1909":"pastor"},["king","teacher","judge"],["rey","maestro","juez"]),
+ word(23,1,"רֹעִי","ro'i",L("my shepherd", "mi pastor"),
+  L("From the verb ra'ah, which means both \"to shepherd\" and \"to feed\". In Hebrew, being a shepherd is first of all about making sure the flock eats. That is why the next verses go straight to green pastures and quiet water.",
+    "Viene del verbo ra'ah, que significa a la vez \"pastorear\" y \"alimentar\". En hebreo, ser pastor es ante todo procurar que el rebaño coma. Por eso los versículos siguientes van directo a los pastos verdes y las aguas tranquilas.")),
  verse(23,4,4,"scene_valley_dusk_01",
   L("Even in the darkest place the psalmist is not alone. The shepherd's presence is what takes away the fear.", "Aun en el lugar más oscuro el salmista no está solo. La presencia del pastor es lo que quita el temor."),
   L("Shepherds carried a rod to protect the flock and a staff to guide it. Both were signs that the shepherd was close.", "Los pastores llevaban una vara para proteger al rebaño y un cayado para guiarlo. Ambos eran señal de que el pastor estaba cerca."),
@@ -98,7 +141,19 @@ day(L("The Shepherd", "El Pastor"), L("Psalm 23", "Salmo 23"), 0, [
   L("The psalm ends with confidence: goodness and mercy stay with him, and his home is with God.", "El salmo termina con confianza: el bien y la misericordia lo acompañan, y su hogar está con Dios."),
   L("The Hebrew word for \"follow\" is a strong one. It can also be translated \"pursue\".", "La palabra hebrea para \"seguir\" es fuerte. También puede traducirse \"perseguir\"."),
   L("Read the whole psalm aloud once, slowly.", "Lee el salmo completo en voz alta una vez, despacio.")),
- order(23,[1,2,3]),
+ choice(L("In verse 4, how does David's way of speaking to God change?", "En el versículo 4, ¿cómo cambia la forma en que David le habla a Dios?"),
+  [L("He stops talking about God and talks to him", "Deja de hablar de Dios y le habla a él"), L("He begins to sing louder", "Empieza a cantar más fuerte"), L("He speaks to the sheep instead", "Les habla a las ovejas")], 0,
+  L("Up to verse 3 it is \"he\". In the dark valley it becomes \"you are with me\".", "Hasta el versículo 3 dice \"él\". En el valle oscuro pasa a \"tú estarás conmigo\".")),
+ cross(23,1,4,[
+  xref("EZK",34,15,15, L("Centuries later, after Israel's leaders failed as shepherds, God promises to shepherd his people himself.", "Siglos después, cuando los líderes de Israel fallaron como pastores, Dios promete pastorear él mismo a su pueblo.")),
+  xref("JHN",10,11,11, L("Jesus takes up Psalm 23 and Ezekiel 34 and applies them to himself. The good shepherd goes further than David imagined: he gives his life.", "Jesús retoma el Salmo 23 y Ezequiel 34 y los aplica a sí mismo. El buen pastor va más lejos de lo que David imaginó: da su vida.")),
+  xref("REV",7,17,17, L("The last book of the Bible closes the image: the Lamb becomes the shepherd and leads to living water.", "El último libro de la Biblia cierra la imagen: el Cordero se hace pastor y guía a fuentes de agua viva.")),
+ ]),
+ papal(23,4,4,"benedict",
+  "God’s closeness transforms the reality, the dark valley loses all danger, it is emptied of every threat.",
+  "…la cercanía de Dios transforma la realidad, el valle oscuro pierde toda peligrosidad, se vacía de toda amenaza.",
+  L("General Audience, 5 October 2011, on Psalm 23", "Audiencia general, 5 de octubre de 2011, sobre el Salmo 23"),
+  VAT + "benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20111005.html"),
 ])
 
 # ---------------------------------------------------------------- Day 2
@@ -130,7 +185,14 @@ day(L("Be still", "Estad quietos"), L("Psalm 46", "Salmo 46"), 5, [
   L("The psalm closes by repeating its chorus, so the reader leaves with this truth in mind.", "El salmo cierra repitiendo su estribillo, para que el lector se quede con esta verdad."),
   L("\"Selah\" probably marked a pause in the music, a moment to stop and think.", "\"Selah\" probablemente marcaba una pausa en la música, un momento para detenerse y pensar."),
   L("Choose one line from today to carry with you.", "Elige una línea de hoy para llevar contigo.")),
- missing(46,10,{"KJV":"still","WEB":"still","RV1909":"quietos"},["strong","ready","loud"],["fuertes","listos","alegres"]),
+ word(46,10,"הַרְפּוּ","harpu",L("let go, relax your grip", "suelten, aflojen"),
+  L("From raphah: to let something drop, to loosen the hands. It is not a call to feel calm but to stop clutching. The same verb describes hands that fall limp (2 Samuel 4:1).",
+    "Viene de raphah: dejar caer algo, aflojar las manos. No es una orden de sentirse tranquilo sino de dejar de aferrarse. El mismo verbo describe manos que se debilitan y caen (2 Samuel 4:1).")),
+ cross(46,7,10,[
+  xref("EXO",14,14,14, L("At the Red Sea, with an army behind them, Israel hears the same call: God acts, and they are to be still.", "Ante el Mar Rojo, con un ejército detrás, Israel oye el mismo llamado: Dios actúa, y ellos deben estar quietos.")),
+  xref("ISA",7,14,14, L("\"Immanuel\" means \"God with us\", the same promise as the psalm's chorus, \"the Lord of hosts is with us\".", "\"Emmanuel\" significa \"Dios con nosotros\", la misma promesa del estribillo del salmo: \"el Señor de los ejércitos está con nosotros\".")),
+  xref("MAT",1,23,23, L("Matthew sees that promise fulfilled in Jesus: God is with us in person.", "Mateo ve esa promesa cumplida en Jesús: Dios está con nosotros en persona.")),
+ ]),
 ])
 
 # ---------------------------------------------------------------- Day 3
@@ -147,7 +209,9 @@ day(L("Where help comes from", "De dónde viene el socorro"), L("Psalm 121", "Sa
   L("God steadies the traveler's steps and stays attentive the whole way.", "Dios afirma los pasos del viajero y permanece atento todo el camino."),
   L("Mountain paths were steep and loose. One slip could end a journey.", "Los senderos de montaña eran empinados y sueltos. Un resbalón podía terminar el viaje."),
   L("Think of one step you are nervous to take, and ask for steadiness.", "Piensa en un paso que te pone nervioso dar, y pide firmeza.")),
- order(121,[1,2,3]),
+ word(121,3,"שֹׁמֵר","shomer",L("keeper, guard", "guardián"),
+  L("The verb shamar (to keep, watch over) appears six times in these eight verses. The whole psalm is built around one idea: you are being kept.",
+    "El verbo shamar (guardar, vigilar) aparece seis veces en estos ocho versículos. Todo el salmo gira en torno a una idea: estás siendo guardado.")),
  verse(121,4,4,"scene_night_stars_01",
   L("The one who watches over his people never drifts off.", "El que guarda a su pueblo nunca se duerme."),
   L("Travelers took turns keeping watch at night. The psalm says God needs no one to relieve him.", "Los viajeros se turnaban para vigilar de noche. El salmo dice que Dios no necesita relevo."),
@@ -163,6 +227,16 @@ day(L("Where help comes from", "De dónde viene el socorro"), L("Psalm 121", "Sa
  choice(L("According to Psalm 121, what does the keeper of Israel never do?", "Según el Salmo 121, ¿qué no hace nunca el que guarda a Israel?"),
   [L("Travel", "Viajar"), L("Slumber or sleep", "Adormecerse ni dormir"), L("Speak", "Hablar")], 1,
   L("See verse 4.", "Mira el versículo 4.")),
+ cross(121,4,4,[
+  xref("1KI",18,27,27, L("Elijah mocks the god Baal: maybe he is asleep. The psalm's God is the opposite.", "Elías se burla del dios Baal: tal vez está dormido. El Dios del salmo es todo lo contrario.")),
+  xref("ISA",40,28,28, L("Isaiah says the same to exiles who felt forgotten: the Creator never grows tired.", "Isaías dice lo mismo a exiliados que se sentían olvidados: el Creador nunca se cansa.")),
+  xref("MAT",10,29,30, L("Jesus brings the keeping down to the smallest detail.", "Jesús lleva ese cuidado hasta el detalle más pequeño.")),
+ ]),
+ papal(121,4,5,"benedict",
+  "The divine Pastor knows no rest in the task of caring for his people, for all of us.",
+  "El pastor divino no descansa en su obra de defensa de su pueblo, de todos nosotros.",
+  L("General Audience, 4 May 2005, on Psalm 121", "Audiencia general, 4 de mayo de 2005, sobre el Salmo 121 (120)"),
+  VAT + "benedict-xvi/en/audiences/2005/documents/hf_ben-xvi_aud_20050504.html"),
 ])
 
 # ---------------------------------------------------------------- Day 4
@@ -179,7 +253,6 @@ day(L("When I am afraid", "En el día que temo"), L("Psalms 55, 56, 61, 62", "Sa
   L("God has noticed every restless step and every tear. None of it is lost.", "Dios ha notado cada paso inquieto y cada lágrima. Nada de eso se pierde."),
   L("The image of collecting tears in a bottle is a poetic way of saying God keeps a careful record.", "La imagen de guardar lágrimas en una redoma es una forma poética de decir que Dios lleva cuenta cuidadosa."),
   L("If something has hurt lately, you can say so honestly in prayer.", "Si algo te ha dolido últimamente, puedes decirlo con honestidad en oración.")),
- missing(56,3,{"KJV":"trust","WEB":"trust","RV1909":"confío"},["hide","run","fight"],["huyo","callo","lucho"]),
  verse(55,22,22,"scene_sea_mist_01",
   L("The psalmist urges the reader to hand over what weighs on them, and says God will hold them up.", "El salmista anima al lector a entregar lo que le pesa, y dice que Dios lo sostendrá."),
   L("Psalm 55 was written after a close friend's betrayal. This line comes near the end of that pain.", "El Salmo 55 se escribió tras la traición de un amigo cercano. Esta línea llega casi al final de ese dolor."),
@@ -195,6 +268,19 @@ day(L("When I am afraid", "En el día que temo"), L("Psalms 55, 56, 61, 62", "Sa
  choice(L("In Psalm 55:22, what are we told to do with a burden?", "En el Salmo 55:22, ¿qué se nos dice que hagamos con la carga?"),
   [L("Carry it quietly", "Llevarla en silencio"), L("Ignore it", "Ignorarla"), L("Cast it on the Lord", "Echarla sobre el Señor")], 2,
   L("The verse adds that he will sustain you.", "El versículo añade que él te sustentará.")),
+ word(55,22,"יְהָבְךָ","yehavkha",L("what has been given you, your lot", "lo que te ha tocado, tu carga"),
+  L("A rare word, found only here in the Bible. It comes from the verb \"to give\": not just a weight, but the share of life that has landed on you. The old Greek translation rendered it \"your care\", and that is the word Peter picks up.",
+    "Una palabra rara, que solo aparece aquí en la Biblia. Viene del verbo \"dar\": no es solo un peso, sino la parte de la vida que te ha tocado. La antigua traducción griega la tradujo \"tu preocupación\", y esa es la palabra que retoma Pedro.")),
+ cross(55,22,22,[
+  xref("1PE",5,7,7, L("Peter quotes Psalm 55:22 almost word for word, from the Greek version, and adds the reason: he cares for you.", "Pedro cita el Salmo 55:22 casi palabra por palabra, en su versión griega, y añade el motivo: él tiene cuidado de vosotros.")),
+  xref("MAT",11,28,28, L("Jesus makes the same invitation in his own voice.", "Jesús hace la misma invitación con su propia voz.")),
+  xref("REV",21,4,4, L("The tears that Psalm 56:8 says God keeps are, in the end, wiped away by him.", "Las lágrimas que, según el Salmo 56:8, Dios guarda, al final él mismo las enjuga.")),
+ ]),
+ papal(56,8,8,"francis",
+  "We must not forget that to pray well we must pray as we are, without embellishment.",
+  "No tenemos que olvidar que para rezar bien tenemos que rezar así como somos, no maquillados.",
+  L("General Audience, 14 October 2020, on the prayer of the Psalms (quoting Psalm 56:8)", "Audiencia general, 14 de octubre de 2020, sobre la oración de los salmos (cita el Salmo 56)"),
+  VAT + "francesco/en/audiences/2020/documents/papa-francesco_20201014_udienza-generale.html"),
 ])
 
 # ---------------------------------------------------------------- Day 5
@@ -226,11 +312,23 @@ day(L("Light in the dark", "Luz en la oscuridad"), L("Psalms 27 and 139", "Salmo
   L("Darkness does not hide anything from God. Night and day are alike to him.", "La oscuridad no esconde nada de Dios. Para él la noche y el día son iguales."),
   L("Psalm 139 is a meditation on how completely God knows and accompanies a person.", "El Salmo 139 es una meditación sobre cuán completamente Dios conoce y acompaña a una persona."),
   L("If tonight feels dark, read this verse once more before sleep.", "Si esta noche se siente oscura, lee este versículo una vez más antes de dormir.")),
- missing(27,1,{"KJV":"light","WEB":"light","RV1909":"luz"},["wall","song","road"],["muro","canto","senda"]),
+ word(27,14,"קַוֵּה","qavveh",L("wait, hope", "espera"),
+  L("The verb qavah is related to tiqvah, a word that means both \"hope\" and \"cord\" (the scarlet cord in Joshua 2:18). To wait for God is to hold on to a line that is tied to him.",
+    "El verbo qavah está emparentado con tiqvah, palabra que significa a la vez \"esperanza\" y \"cuerda\" (el cordón de grana de Josué 2:18). Esperar en Dios es sostenerse de una cuerda atada a él.")),
+ cross(27,1,1,[
+  xref("MIC",7,8,8, L("The prophet Micah speaks the same confidence from inside the dark, not after it.", "El profeta Miqueas expresa la misma confianza desde dentro de la oscuridad, no después.")),
+  xref("JHN",8,12,12, L("Jesus claims for himself what the psalm says of the Lord.", "Jesús reclama para sí lo que el salmo dice del Señor.")),
+  xref("JHN",1,5,5, L("Psalm 139 says darkness cannot hide us from God. John says it cannot put his light out.", "El Salmo 139 dice que la oscuridad no nos esconde de Dios. Juan dice que tampoco puede apagar su luz.")),
+ ]),
+ papal(139,12,12,"benedict",
+  "Even in the darkest nights of our lives, he does not abandon us.",
+  "No nos abandona ni siquiera en las noches más oscuras de nuestra vida.",
+  L("General Audience, 14 December 2005, on Psalm 139", "Audiencia general, 14 de diciembre de 2005, sobre el Salmo 139 (138)"),
+  VAT + "benedict-xvi/en/audiences/2005/documents/hf_ben-xvi_aud_20051214.html"),
 ])
 
 # ---------------------------------------------------------------- Day 6
-day(L("Near to the brokenhearted", "Cercano a los quebrantados"), L("Psalms 34, 94, 147", "Salmos 34, 94, 147"), 3, [
+day(L("Near to the brokenhearted", "Cercano a los quebrantados"), L("Psalms 34, 94, 147", "Salmos 34, 94, 147"), 4, [
  verse(34,4,4,"scene_meadow_day_01",
   L("David looked for God, was answered, and was freed from his fears.", "David buscó a Dios, fue respondido y fue librado de sus temores."),
   L("The psalm is linked to a narrow escape, when David pretended to be mad to get away from a foreign king.", "El salmo se relaciona con un escape apurado, cuando David se fingió loco para huir de un rey extranjero."),
@@ -258,7 +356,14 @@ day(L("Near to the brokenhearted", "Cercano a los quebrantados"), L("Psalms 34, 
   L("God is pictured tending wounds, the way someone carefully bandages an injury.", "Se describe a Dios atendiendo heridas, como quien venda con cuidado una lesión."),
   L("The psalm was likely sung after the exile, when a scattered people were being gathered home.", "El salmo probablemente se cantó tras el exilio, cuando un pueblo disperso era reunido de vuelta a casa."),
   L("Healing is often slow. Be patient with yourself today.", "Sanar suele ser lento. Ten paciencia contigo hoy.")),
- missing(34,18,{"KJV":"broken","WEB":"broken","RV1909":"quebrantados"},["proud","busy","loud"],["orgullosos","ocupados","alegres"]),
+ word(34,18,"נִשְׁבְּרֵי־לֵב","nishberei-lev",L("broken of heart", "quebrantados de corazón"),
+  L("Shavar is the verb for shattering a clay jar. And lev, the heart, is in Hebrew the center of the whole person: thinking, choosing and feeling. So this is someone broken at the core, and it is exactly there that God draws near.",
+    "Shavar es el verbo con que se rompe una vasija de barro. Y lev, el corazón, es en hebreo el centro de toda la persona: pensar, decidir y sentir. Se trata de alguien roto por dentro, y es justo ahí donde Dios se acerca.")),
+ cross(34,8,18,[
+  xref("1PE",2,3,3, L("Peter borrows \"taste and see\" from this psalm for new believers.", "Pedro toma el \"gustad y ved\" de este salmo para los nuevos creyentes.")),
+  xref("ISA",61,1,1, L("The mission of God's anointed one includes binding up the brokenhearted, the same picture as Psalm 147:3.", "La misión del ungido de Dios incluye vendar a los quebrantados de corazón, la misma imagen del Salmo 147:3.")),
+  xref("LUK",4,18,18, L("Jesus reads Isaiah 61 in the synagogue of Nazareth and says it is fulfilled today.", "Jesús lee Isaías 61 en la sinagoga de Nazaret y dice que hoy se cumple.")),
+ ]),
 ])
 
 # ---------------------------------------------------------------- Day 7
@@ -290,11 +395,23 @@ day(L("Rest, and morning", "Descanso y mañana"), L("Psalms 3, 4, 30, 91, 131, 1
   L("The psalmist has quieted himself, like a contented child resting with its mother.", "El salmista se ha aquietado, como un niño satisfecho que descansa con su madre."),
   L("One of the shortest psalms. It is about setting aside what is too great to grasp, and resting.", "Uno de los salmos más cortos. Trata de dejar a un lado lo que es demasiado grande para entender, y descansar."),
   L("You finished the week. Sit with that quiet for a moment.", "Terminaste la semana. Quédate un momento con esa quietud.")),
- missing(30,5,{"KJV":"morning","WEB":"morning","RV1909":"mañana"},["evening","winter","harvest"],["noche","sombra","cosecha"]),
+ word(131,2,"גָמֻל","gamul",L("weaned", "destetado"),
+  L("Not a nursing baby but a child already weaned, two or three years old in ancient Israel (Hannah weaned Samuel before bringing him to the temple, 1 Samuel 1:24). The child rests on its mother not to get something, but simply to be with her.",
+    "No es un bebé que mama sino un niño ya destetado, de dos o tres años en el antiguo Israel (Ana destetó a Samuel antes de llevarlo al templo, 1 Samuel 1:24). El niño descansa sobre su madre no para recibir algo, sino solo para estar con ella.")),
+ cross(4,8,8,[
+  xref("MRK",4,38,38, L("Jesus sleeps through a storm. He lives what Psalms 3 and 4 describe.", "Jesús duerme en medio de una tormenta. Vive lo que describen los Salmos 3 y 4.")),
+  xref("MAT",18,3,3, L("Psalm 131's child becomes Jesus' picture of the way into the kingdom.", "El niño del Salmo 131 se vuelve en Jesús la imagen de cómo se entra al reino.")),
+  xref("JHN",16,22,22, L("Like Psalm 30:5, sorrow has a night, and joy a morning that no one can take away.", "Como en el Salmo 30:5, la tristeza tiene su noche, y la alegría una mañana que nadie puede quitar.")),
+ ]),
+ papal(131,2,2,"benedict",
+  "The child to which the Psalmist refers is now bound to the mother by a most personal and intimate bond…",
+  "El niño al que alude el salmista está vinculado a su madre por una relación ya más personal e íntima…",
+  L("General Audience, 10 August 2005, on Psalm 131", "Audiencia general, 10 de agosto de 2005, sobre el Salmo 131 (130)"),
+  VAT + "benedict-xvi/en/audiences/2005/documents/hf_ben-xvi_aud_20050810.html"),
 ])
 
 content = {
- "version": 1,
+ "version": 2,
  "translations": [
   {"id": "KJV", "name": "King James Version", "language": "en", "license": "publicDomain"},
   {"id": "WEB", "name": "World English Bible", "language": "en", "license": "publicDomain"},

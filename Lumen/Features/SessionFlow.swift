@@ -179,6 +179,16 @@ struct SessionFlow: View {
             OrderCheck(reference: card.ref?.display(lang) ?? "",
                        pieces: (card.pieces ?? []).map { $0[profile.translationID] ?? $0["KJV"] ?? "" },
                        completed: checkResults[i] != nil) { answered(i, $0) }
+        case .crossRef:
+            CrossRefCard(reference: card.ref?.display(lang) ?? "", links: card.links ?? [], translationID: profile.translationID)
+        case .wordStudy:
+            if let word = card.word {
+                WordStudyCard(reference: card.ref?.display(lang) ?? "", word: word)
+            }
+        case .papal:
+            if let quote = card.quote {
+                PapalQuoteCard(reference: card.ref?.display(lang) ?? "", quote: quote)
+            }
         }
     }
 
@@ -270,7 +280,7 @@ struct SessionFlow: View {
         guard result == nil, let plan else { return }
         var xp = Rules.xpCompletionBonus
         if !plan.isExtra {
-            xp += cards.filter { $0.type == .verse }.count * Rules.xpPerVerse
+            xp += cards.filter { $0.type == .verse || $0.isStudy }.count * Rules.xpPerVerse
             xp += checkResults.values.reduce(0) { $0 + ($1 ? Rules.xpCheckFirstTry : Rules.xpCheckRetry) }
         }
         let outcome = profile.completeSession(xpEarned: xp, journeyID: plan.journey.id, journeyDay: plan.day.day, isReview: plan.isReview)
@@ -329,6 +339,138 @@ struct UnderstandSheet: View {
             }
             .frame(maxWidth: .infinity, alignment: .leading)
             .softCard(padding: 16)
+        }
+    }
+}
+
+// MARK: - Study cards
+
+/// Read-only cards that open the passage up: other passages, a word in the original, words of the Popes.
+private struct StudyContainer<Content: View>: View {
+    var tag: String
+    var symbol: String
+    var title: String?
+    var reference: String
+    @ViewBuilder var content: () -> Content
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            Label(tag, systemImage: symbol)
+                .font(Brand.Fonts.caption)
+                .foregroundStyle(Brand.Palette.petrolSoft)
+                .padding(.horizontal, 10)
+                .padding(.vertical, 5)
+                .background(Capsule().fill(Brand.Palette.cream))
+            if let title {
+                Text(title)
+                    .font(Brand.Fonts.title)
+                    .foregroundStyle(Brand.Palette.petrol)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            Text(reference)
+                .font(Brand.Fonts.reference)
+                .foregroundStyle(Brand.Palette.petrolSoft)
+            content()
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .softCard()
+    }
+}
+
+struct CrossRefCard: View {
+    let reference: String
+    let links: [CrossLink]
+    let translationID: String
+    @Environment(\.lang) private var lang
+
+    var body: some View {
+        StudyContainer(tag: Copy.studyCrossTag(lang), symbol: "arrow.triangle.branch",
+                       title: Copy.studyCrossTitle(lang), reference: reference) {
+            ForEach(links, id: \.self) { link in
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(link.ref.display(lang))
+                        .font(Brand.Fonts.reference)
+                        .foregroundStyle(Brand.Palette.petrol)
+                    Text(link.verseText(translationID))
+                        .font(.system(.body, design: .serif))
+                        .foregroundStyle(Brand.Palette.brown)
+                        .fixedSize(horizontal: false, vertical: true)
+                    Text(link.note(lang))
+                        .font(Brand.Fonts.callout)
+                        .foregroundStyle(Brand.Palette.petrolSoft)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .padding(14)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Brand.Palette.cream.opacity(0.7)))
+                .accessibilityElement(children: .combine)
+            }
+        }
+    }
+}
+
+struct WordStudyCard: View {
+    let reference: String
+    let word: WordStudy
+    @Environment(\.lang) private var lang
+
+    var body: some View {
+        StudyContainer(tag: Copy.studyWordTag(lang), symbol: "text.magnifyingglass",
+                       title: Copy.studyWordTitle(lang), reference: reference) {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(word.original)
+                    .font(.system(size: 40, weight: .medium, design: .serif))
+                    .foregroundStyle(Brand.Palette.brown)
+                    .accessibilityHidden(true)
+                Text(word.transliteration)
+                    .font(.system(.title3, design: .serif).italic())
+                    .foregroundStyle(Brand.Palette.petrol)
+                Text(word.gloss(lang))
+                    .font(Brand.Fonts.headline)
+                    .foregroundStyle(Brand.Palette.petrolSoft)
+            }
+            .accessibilityElement(children: .combine)
+            Text(word.body(lang))
+                .font(Brand.Fonts.body)
+                .foregroundStyle(Brand.Palette.petrol)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+    }
+}
+
+struct PapalQuoteCard: View {
+    let reference: String
+    let quote: PapalQuote
+    @Environment(\.lang) private var lang
+
+    var body: some View {
+        StudyContainer(tag: Copy.studyPapalTag(lang), symbol: "quote.opening",
+                       title: nil, reference: reference) {
+            Text(lang == .es ? "«\(quote.text(lang))»" : "“\(quote.text(lang))”")
+                .font(Brand.Fonts.verse)
+                .foregroundStyle(Brand.Palette.brown)
+                .lineSpacing(4)
+                .fixedSize(horizontal: false, vertical: true)
+            VStack(alignment: .leading, spacing: 3) {
+                Text(quote.pope(lang))
+                    .font(Brand.Fonts.headline)
+                    .foregroundStyle(Brand.Palette.petrol)
+                Text(quote.source(lang))
+                    .font(Brand.Fonts.callout)
+                    .foregroundStyle(Brand.Palette.petrolSoft)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .accessibilityElement(children: .combine)
+            if let url = URL(string: quote.url(lang)) {
+                Link(destination: url) {
+                    Label(Copy.studyPapalRead(lang), systemImage: "arrow.up.right.square")
+                        .font(Brand.Fonts.callout.weight(.semibold))
+                        .foregroundStyle(Brand.Palette.petrol)
+                }
+            }
+            Text(Copy.studyPapalNote(lang))
+                .font(Brand.Fonts.caption)
+                .foregroundStyle(Brand.Palette.petrolSoft)
         }
     }
 }

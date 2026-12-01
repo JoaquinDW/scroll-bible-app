@@ -37,7 +37,45 @@ struct VerseRef: Codable, Hashable {
 }
 
 enum CardKind: String, Codable {
-    case verse, choice, missingWord, order
+    case verse, choice
+    /// Study cards: read-only, no answer needed.
+    case crossRef, wordStudy, papal
+    /// Memorization drills. Still decodable, no longer used by the seeded content.
+    case missingWord, order
+}
+
+/// Another passage that sheds light on the one being read.
+struct CrossLink: Codable, Hashable {
+    let ref: VerseRef
+    /// Scripture text keyed by translation id, pulled from the same public-domain sources.
+    let text: [String: String]
+    /// Why this passage belongs next to today's reading.
+    let note: LText
+
+    func verseText(_ translationID: String) -> String {
+        text[translationID] ?? text["KJV"] ?? ""
+    }
+}
+
+/// A key word in the original language.
+struct WordStudy: Codable, Hashable {
+    /// The word in Hebrew or Greek script.
+    let original: String
+    let transliteration: String
+    /// Short gloss, e.g. "to let go, to relax".
+    let gloss: LText
+    let body: LText
+}
+
+/// A verbatim quotation from a Pope, always with its official source.
+struct PapalQuote: Codable, Hashable {
+    let pope: LText
+    /// The quoted words, verbatim from the official English and Spanish texts.
+    let text: LText
+    /// E.g. "General Audience, 5 October 2011".
+    let source: LText
+    /// vatican.va page for each language.
+    let url: LText
 }
 
 struct Blank: Codable, Hashable {
@@ -66,8 +104,16 @@ struct SessionCard: Codable, Hashable {
     let blanks: [String: Blank]?
     // order, each piece keyed by translation id
     let pieces: [[String: String]]?
+    // crossRef
+    let links: [CrossLink]?
+    // wordStudy
+    let word: WordStudy?
+    // papal
+    let quote: PapalQuote?
 
-    var isCheck: Bool { type != .verse }
+    /// Checks need an answer before the reader can move on.
+    var isCheck: Bool { type == .choice || type == .missingWord || type == .order }
+    var isStudy: Bool { type == .crossRef || type == .wordStudy || type == .papal }
 
     func verseText(_ translationID: String) -> String {
         text?[translationID] ?? text?["KJV"] ?? ""

@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "translations": [
   {
    "id": "KJV",
@@ -133,43 +133,23 @@
        }
       },
       {
-       "type": "missingWord",
+       "type": "wordStudy",
        "ref": {
         "book": "PSA",
         "chapter": 23,
         "verseStart": 1,
         "verseEnd": 1
        },
-       "blanks": {
-        "KJV": {
-         "prompt": "The Lord is my _____; I shall not want.",
-         "answer": "shepherd",
-         "options": [
-          "judge",
-          "king",
-          "shepherd",
-          "teacher"
-         ]
+       "word": {
+        "original": "רֹעִי",
+        "transliteration": "ro'i",
+        "gloss": {
+         "en": "my shepherd",
+         "es": "mi pastor"
         },
-        "WEB": {
-         "prompt": "Yahweh is my _____: I shall lack nothing.",
-         "answer": "shepherd",
-         "options": [
-          "judge",
-          "king",
-          "shepherd",
-          "teacher"
-         ]
-        },
-        "RV1909": {
-         "prompt": "Jehová es mi _____; nada me faltará.",
-         "answer": "pastor",
-         "options": [
-          "juez",
-          "maestro",
-          "pastor",
-          "rey"
-         ]
+        "body": {
+         "en": "From the verb ra'ah, which means both \"to shepherd\" and \"to feed\". In Hebrew, being a shepherd is first of all about making sure the flock eats. That is why the next verses go straight to green pastures and quiet water.",
+         "es": "Viene del verbo ra'ah, que significa a la vez \"pastorear\" y \"alimentar\". En hebreo, ser pastor es ante todo procurar que el rebaño coma. Por eso los versículos siguientes van directo a los pastos verdes y las aguas tranquilas."
         }
        }
       },
@@ -255,30 +235,119 @@
        }
       },
       {
-       "type": "order",
+       "type": "choice",
+       "question": {
+        "en": "In verse 4, how does David's way of speaking to God change?",
+        "es": "En el versículo 4, ¿cómo cambia la forma en que David le habla a Dios?"
+       },
+       "options": [
+        {
+         "en": "He stops talking about God and talks to him",
+         "es": "Deja de hablar de Dios y le habla a él"
+        },
+        {
+         "en": "He begins to sing louder",
+         "es": "Empieza a cantar más fuerte"
+        },
+        {
+         "en": "He speaks to the sheep instead",
+         "es": "Les habla a las ovejas"
+        }
+       ],
+       "answer": 0,
+       "note": {
+        "en": "Up to verse 3 it is \"he\". In the dark valley it becomes \"you are with me\".",
+        "es": "Hasta el versículo 3 dice \"él\". En el valle oscuro pasa a \"tú estarás conmigo\"."
+       }
+      },
+      {
+       "type": "crossRef",
        "ref": {
         "book": "PSA",
         "chapter": 23,
         "verseStart": 1,
-        "verseEnd": 3
+        "verseEnd": 4
        },
-       "pieces": [
+       "links": [
         {
-         "KJV": "The Lord is my shepherd; I shall not want.",
-         "WEB": "Yahweh is my shepherd: I shall lack nothing.",
-         "RV1909": "Jehová es mi pastor; nada me faltará."
+         "ref": {
+          "book": "EZK",
+          "chapter": 34,
+          "verseStart": 15,
+          "verseEnd": 15
+         },
+         "text": {
+          "KJV": "I will feed my flock, and I will cause them to lie down, saith the Lord God.",
+          "WEB": "I myself will be the shepherd of my sheep, and I will cause them to lie down, says the Lord Yahweh.",
+          "RV1909": "Yo apacentaré mis ovejas, y yo les haré tener majada, dice el Señor Jehová."
+         },
+         "note": {
+          "en": "Centuries later, after Israel's leaders failed as shepherds, God promises to shepherd his people himself.",
+          "es": "Siglos después, cuando los líderes de Israel fallaron como pastores, Dios promete pastorear él mismo a su pueblo."
+         }
         },
         {
-         "KJV": "He maketh me to lie down in green pastures: he leadeth me beside the still waters.",
-         "WEB": "He makes me lie down in green pastures. He leads me beside still waters.",
-         "RV1909": "En lugares de delicados pastos me hará yacer: junto á aguas de reposo me pastoreará."
+         "ref": {
+          "book": "JHN",
+          "chapter": 10,
+          "verseStart": 11,
+          "verseEnd": 11
+         },
+         "text": {
+          "KJV": "I am the good shepherd: the good shepherd giveth his life for the sheep.",
+          "WEB": "I am the good shepherd. The good shepherd lays down his life for the sheep.",
+          "RV1909": "Yo soy el buen pastor: el buen pastor su vida da por las ovejas."
+         },
+         "note": {
+          "en": "Jesus takes up Psalm 23 and Ezekiel 34 and applies them to himself. The good shepherd goes further than David imagined: he gives his life.",
+          "es": "Jesús retoma el Salmo 23 y Ezequiel 34 y los aplica a sí mismo. El buen pastor va más lejos de lo que David imaginó: da su vida."
+         }
         },
         {
-         "KJV": "He restoreth my soul: he leadeth me in the paths of righteousness for his name’s sake.",
-         "WEB": "He restores my soul. He guides me in the paths of righteousness for his name’s sake.",
-         "RV1909": "Confortará mi alma; guiaráme por sendas de justicia por amor de su nombre."
+         "ref": {
+          "book": "REV",
+          "chapter": 7,
+          "verseStart": 17,
+          "verseEnd": 17
+         },
+         "text": {
+          "KJV": "For the Lamb which is in the midst of the throne shall feed them, and shall lead them unto living fountains of waters: and God shall wipe away all tears from their eyes.",
+          "WEB": "For the Lamb who is in the middle of the throne shepherds them and leads them to springs of life-giving waters. And God will wipe away every tear from their eyes.",
+          "RV1909": "Porque el Cordero que está en medio del trono los pastoreará, y los guiará á fuentes vivas de aguas: y Dios limpiará toda lágrima de los ojos de ellos."
+         },
+         "note": {
+          "en": "The last book of the Bible closes the image: the Lamb becomes the shepherd and leads to living water.",
+          "es": "El último libro de la Biblia cierra la imagen: el Cordero se hace pastor y guía a fuentes de agua viva."
+         }
         }
        ]
+      },
+      {
+       "type": "papal",
+       "ref": {
+        "book": "PSA",
+        "chapter": 23,
+        "verseStart": 4,
+        "verseEnd": 4
+       },
+       "quote": {
+        "pope": {
+         "en": "Benedict XVI",
+         "es": "Benedicto XVI"
+        },
+        "text": {
+         "en": "God’s closeness transforms the reality, the dark valley loses all danger, it is emptied of every threat.",
+         "es": "…la cercanía de Dios transforma la realidad, el valle oscuro pierde toda peligrosidad, se vacía de toda amenaza."
+        },
+        "source": {
+         "en": "General Audience, 5 October 2011, on Psalm 23",
+         "es": "Audiencia general, 5 de octubre de 2011, sobre el Salmo 23"
+        },
+        "url": {
+         "en": "https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20111005.html",
+         "es": "https://www.vatican.va/content/benedict-xvi/es/audiences/2011/documents/hf_ben-xvi_aud_20111005.html"
+        }
+       }
       }
      ]
     },
@@ -483,45 +552,87 @@
        }
       },
       {
-       "type": "missingWord",
+       "type": "wordStudy",
        "ref": {
         "book": "PSA",
         "chapter": 46,
         "verseStart": 10,
         "verseEnd": 10
        },
-       "blanks": {
-        "KJV": {
-         "prompt": "Be _____, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth.",
-         "answer": "still",
-         "options": [
-          "loud",
-          "ready",
-          "still",
-          "strong"
-         ]
+       "word": {
+        "original": "הַרְפּוּ",
+        "transliteration": "harpu",
+        "gloss": {
+         "en": "let go, relax your grip",
+         "es": "suelten, aflojen"
         },
-        "WEB": {
-         "prompt": "“Be _____, and know that I am God. I will be exalted among the nations. I will be exalted in the earth.”",
-         "answer": "still",
-         "options": [
-          "loud",
-          "ready",
-          "still",
-          "strong"
-         ]
-        },
-        "RV1909": {
-         "prompt": "Estad _____, y conoced que yo soy Dios: ensalzado he de ser entre las gentes, ensalzado seré en la tierra.",
-         "answer": "quietos",
-         "options": [
-          "alegres",
-          "fuertes",
-          "listos",
-          "quietos"
-         ]
+        "body": {
+         "en": "From raphah: to let something drop, to loosen the hands. It is not a call to feel calm but to stop clutching. The same verb describes hands that fall limp (2 Samuel 4:1).",
+         "es": "Viene de raphah: dejar caer algo, aflojar las manos. No es una orden de sentirse tranquilo sino de dejar de aferrarse. El mismo verbo describe manos que se debilitan y caen (2 Samuel 4:1)."
         }
        }
+      },
+      {
+       "type": "crossRef",
+       "ref": {
+        "book": "PSA",
+        "chapter": 46,
+        "verseStart": 7,
+        "verseEnd": 10
+       },
+       "links": [
+        {
+         "ref": {
+          "book": "EXO",
+          "chapter": 14,
+          "verseStart": 14,
+          "verseEnd": 14
+         },
+         "text": {
+          "KJV": "The Lord shall fight for you, and ye shall hold your peace.",
+          "WEB": "Yahweh will fight for you, and you shall be still.",
+          "RV1909": "Jehová peleará por vosotros, y vosotros estaréis quedos."
+         },
+         "note": {
+          "en": "At the Red Sea, with an army behind them, Israel hears the same call: God acts, and they are to be still.",
+          "es": "Ante el Mar Rojo, con un ejército detrás, Israel oye el mismo llamado: Dios actúa, y ellos deben estar quietos."
+         }
+        },
+        {
+         "ref": {
+          "book": "ISA",
+          "chapter": 7,
+          "verseStart": 14,
+          "verseEnd": 14
+         },
+         "text": {
+          "KJV": "Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.",
+          "WEB": "Therefore the Lord himself will give you a sign. Behold, the virgin will conceive, and bear a son, and shall call his name Immanuel.",
+          "RV1909": "Por tanto el mismo Señor os dará señal: He aquí que la virgen concebirá, y parirá hijo, y llamará su nombre Emmanuel."
+         },
+         "note": {
+          "en": "\"Immanuel\" means \"God with us\", the same promise as the psalm's chorus, \"the Lord of hosts is with us\".",
+          "es": "\"Emmanuel\" significa \"Dios con nosotros\", la misma promesa del estribillo del salmo: \"el Señor de los ejércitos está con nosotros\"."
+         }
+        },
+        {
+         "ref": {
+          "book": "MAT",
+          "chapter": 1,
+          "verseStart": 23,
+          "verseEnd": 23
+         },
+         "text": {
+          "KJV": "Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.",
+          "WEB": "“Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel;” which is, being interpreted, “God with us.”",
+          "RV1909": "He aquí la virgen concebirá y parirá un hijo, y llamarás su nombre Emmanuel, que declarado, es: Con nosotros Dios."
+         },
+         "note": {
+          "en": "Matthew sees that promise fulfilled in Jesus: God is with us in person.",
+          "es": "Mateo ve esa promesa cumplida en Jesús: Dios está con nosotros en persona."
+         }
+        }
+       ]
       }
      ]
     },
@@ -619,30 +730,25 @@
        }
       },
       {
-       "type": "order",
+       "type": "wordStudy",
        "ref": {
         "book": "PSA",
         "chapter": 121,
-        "verseStart": 1,
+        "verseStart": 3,
         "verseEnd": 3
        },
-       "pieces": [
-        {
-         "KJV": "I will lift up mine eyes unto the hills, from whence cometh my help.",
-         "WEB": "I will lift up my eyes to the hills. Where does my help come from?",
-         "RV1909": "Alzaré mis ojos á los montes, de donde vendrá mi socorro."
+       "word": {
+        "original": "שֹׁמֵר",
+        "transliteration": "shomer",
+        "gloss": {
+         "en": "keeper, guard",
+         "es": "guardián"
         },
-        {
-         "KJV": "My help cometh from the Lord, which made heaven and earth.",
-         "WEB": "My help comes from Yahweh, who made heaven and earth.",
-         "RV1909": "Mi socorro viene de Jehová, que hizo los cielos y la tierra."
-        },
-        {
-         "KJV": "He will not suffer thy foot to be moved: he that keepeth thee will not slumber.",
-         "WEB": "He will not allow your foot to be moved. He who keeps you will not slumber.",
-         "RV1909": "No dará tu pie al resbaladero; ni se dormirá el que te guarda."
+        "body": {
+         "en": "The verb shamar (to keep, watch over) appears six times in these eight verses. The whole psalm is built around one idea: you are being kept.",
+         "es": "El verbo shamar (guardar, vigilar) aparece seis veces en estos ocho versículos. Todo el salmo gira en torno a una idea: estás siendo guardado."
         }
-       ]
+       }
       },
       {
        "type": "verse",
@@ -750,6 +856,95 @@
         "en": "See verse 4.",
         "es": "Mira el versículo 4."
        }
+      },
+      {
+       "type": "crossRef",
+       "ref": {
+        "book": "PSA",
+        "chapter": 121,
+        "verseStart": 4,
+        "verseEnd": 4
+       },
+       "links": [
+        {
+         "ref": {
+          "book": "1KI",
+          "chapter": 18,
+          "verseStart": 27,
+          "verseEnd": 27
+         },
+         "text": {
+          "KJV": "And it came to pass at noon, that Elijah mocked them, and said, Cry aloud: for he is a god; either he is talking, or he is pursuing, or he is in a journey, or peradventure he sleepeth, and must be awaked.",
+          "WEB": "At noon, Elijah mocked them, and said, “Cry aloud; for he is a god. Either he is deep in thought, or he has gone somewhere, or he is on a journey, or perhaps he sleeps and must be awakened.”",
+          "RV1909": "Y aconteció al medio día, que Elías se burlaba de ellos, diciendo: Gritad en alta voz, que dios es: quizá está conversando, ó tiene algún empeño, ó va de camino; acaso duerme, y despertará."
+         },
+         "note": {
+          "en": "Elijah mocks the god Baal: maybe he is asleep. The psalm's God is the opposite.",
+          "es": "Elías se burla del dios Baal: tal vez está dormido. El Dios del salmo es todo lo contrario."
+         }
+        },
+        {
+         "ref": {
+          "book": "ISA",
+          "chapter": 40,
+          "verseStart": 28,
+          "verseEnd": 28
+         },
+         "text": {
+          "KJV": "Hast thou not known? hast thou not heard, that the everlasting God, the Lord, the Creator of the ends of the earth, fainteth not, neither is weary? there is no searching of his understanding.",
+          "WEB": "Haven’t you known? Haven’t you heard? The everlasting God, Yahweh, the Creator of the ends of the earth, doesn’t faint. He isn’t weary. His understanding is unsearchable.",
+          "RV1909": "¿No has sabido, no has oído que el Dios del siglo es Jehová, el cual crió los términos de la tierra? No se trabaja, ni se fatiga con cansancio, y su entendimiento no hay quien lo alcance."
+         },
+         "note": {
+          "en": "Isaiah says the same to exiles who felt forgotten: the Creator never grows tired.",
+          "es": "Isaías dice lo mismo a exiliados que se sentían olvidados: el Creador nunca se cansa."
+         }
+        },
+        {
+         "ref": {
+          "book": "MAT",
+          "chapter": 10,
+          "verseStart": 29,
+          "verseEnd": 30
+         },
+         "text": {
+          "KJV": "Are not two sparrows sold for a farthing? and one of them shall not fall on the ground without your Father. But the very hairs of your head are all numbered.",
+          "WEB": "Aren’t two sparrows sold for an assarion coin? Not one of them falls on the ground apart from your Father’s will, but the very hairs of your head are all numbered.",
+          "RV1909": "¿No se venden dos pajarillos por un cuarto? Con todo, ni uno de ellos cae á tierra sin vuestro Padre. Pues aun vuestros cabellos están todos contados."
+         },
+         "note": {
+          "en": "Jesus brings the keeping down to the smallest detail.",
+          "es": "Jesús lleva ese cuidado hasta el detalle más pequeño."
+         }
+        }
+       ]
+      },
+      {
+       "type": "papal",
+       "ref": {
+        "book": "PSA",
+        "chapter": 121,
+        "verseStart": 4,
+        "verseEnd": 5
+       },
+       "quote": {
+        "pope": {
+         "en": "Benedict XVI",
+         "es": "Benedicto XVI"
+        },
+        "text": {
+         "en": "The divine Pastor knows no rest in the task of caring for his people, for all of us.",
+         "es": "El pastor divino no descansa en su obra de defensa de su pueblo, de todos nosotros."
+        },
+        "source": {
+         "en": "General Audience, 4 May 2005, on Psalm 121",
+         "es": "Audiencia general, 4 de mayo de 2005, sobre el Salmo 121 (120)"
+        },
+        "url": {
+         "en": "https://www.vatican.va/content/benedict-xvi/en/audiences/2005/documents/hf_ben-xvi_aud_20050504.html",
+         "es": "https://www.vatican.va/content/benedict-xvi/es/audiences/2005/documents/hf_ben-xvi_aud_20050504.html"
+        }
+       }
       }
      ]
     },
@@ -844,47 +1039,6 @@
        "apply": {
         "en": "If something has hurt lately, you can say so honestly in prayer.",
         "es": "Si algo te ha dolido últimamente, puedes decirlo con honestidad en oración."
-       }
-      },
-      {
-       "type": "missingWord",
-       "ref": {
-        "book": "PSA",
-        "chapter": 56,
-        "verseStart": 3,
-        "verseEnd": 3
-       },
-       "blanks": {
-        "KJV": {
-         "prompt": "What time I am afraid, I will _____ in thee.",
-         "answer": "trust",
-         "options": [
-          "fight",
-          "hide",
-          "run",
-          "trust"
-         ]
-        },
-        "WEB": {
-         "prompt": "When I am afraid, I will put my _____ in you.",
-         "answer": "trust",
-         "options": [
-          "fight",
-          "hide",
-          "run",
-          "trust"
-         ]
-        },
-        "RV1909": {
-         "prompt": "En el día que temo, yo en ti _____.",
-         "answer": "confío",
-         "options": [
-          "callo",
-          "confío",
-          "huyo",
-          "lucho"
-         ]
-        }
        }
       },
       {
@@ -992,6 +1146,116 @@
        "note": {
         "en": "The verse adds that he will sustain you.",
         "es": "El versículo añade que él te sustentará."
+       }
+      },
+      {
+       "type": "wordStudy",
+       "ref": {
+        "book": "PSA",
+        "chapter": 55,
+        "verseStart": 22,
+        "verseEnd": 22
+       },
+       "word": {
+        "original": "יְהָבְךָ",
+        "transliteration": "yehavkha",
+        "gloss": {
+         "en": "what has been given you, your lot",
+         "es": "lo que te ha tocado, tu carga"
+        },
+        "body": {
+         "en": "A rare word, found only here in the Bible. It comes from the verb \"to give\": not just a weight, but the share of life that has landed on you. The old Greek translation rendered it \"your care\", and that is the word Peter picks up.",
+         "es": "Una palabra rara, que solo aparece aquí en la Biblia. Viene del verbo \"dar\": no es solo un peso, sino la parte de la vida que te ha tocado. La antigua traducción griega la tradujo \"tu preocupación\", y esa es la palabra que retoma Pedro."
+        }
+       }
+      },
+      {
+       "type": "crossRef",
+       "ref": {
+        "book": "PSA",
+        "chapter": 55,
+        "verseStart": 22,
+        "verseEnd": 22
+       },
+       "links": [
+        {
+         "ref": {
+          "book": "1PE",
+          "chapter": 5,
+          "verseStart": 7,
+          "verseEnd": 7
+         },
+         "text": {
+          "KJV": "Casting all your care upon him; for he careth for you.",
+          "WEB": "Casting all your worries on him, because he cares for you.",
+          "RV1909": "Echando toda vuestra solicitud en él, porque él tiene cuidado de vosotros."
+         },
+         "note": {
+          "en": "Peter quotes Psalm 55:22 almost word for word, from the Greek version, and adds the reason: he cares for you.",
+          "es": "Pedro cita el Salmo 55:22 casi palabra por palabra, en su versión griega, y añade el motivo: él tiene cuidado de vosotros."
+         }
+        },
+        {
+         "ref": {
+          "book": "MAT",
+          "chapter": 11,
+          "verseStart": 28,
+          "verseEnd": 28
+         },
+         "text": {
+          "KJV": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+          "WEB": "Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+          "RV1909": "Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar."
+         },
+         "note": {
+          "en": "Jesus makes the same invitation in his own voice.",
+          "es": "Jesús hace la misma invitación con su propia voz."
+         }
+        },
+        {
+         "ref": {
+          "book": "REV",
+          "chapter": 21,
+          "verseStart": 4,
+          "verseEnd": 4
+         },
+         "text": {
+          "KJV": "And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away.",
+          "WEB": "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away.",
+          "RV1909": "Y limpiará Dios toda lágrima de los ojos de ellos; y la muerte no será más; y no habrá más llanto, ni clamor, ni dolor: porque las primeras cosas son pasadas."
+         },
+         "note": {
+          "en": "The tears that Psalm 56:8 says God keeps are, in the end, wiped away by him.",
+          "es": "Las lágrimas que, según el Salmo 56:8, Dios guarda, al final él mismo las enjuga."
+         }
+        }
+       ]
+      },
+      {
+       "type": "papal",
+       "ref": {
+        "book": "PSA",
+        "chapter": 56,
+        "verseStart": 8,
+        "verseEnd": 8
+       },
+       "quote": {
+        "pope": {
+         "en": "Francis",
+         "es": "Francisco"
+        },
+        "text": {
+         "en": "We must not forget that to pray well we must pray as we are, without embellishment.",
+         "es": "No tenemos que olvidar que para rezar bien tenemos que rezar así como somos, no maquillados."
+        },
+        "source": {
+         "en": "General Audience, 14 October 2020, on the prayer of the Psalms (quoting Psalm 56:8)",
+         "es": "Audiencia general, 14 de octubre de 2020, sobre la oración de los salmos (cita el Salmo 56)"
+        },
+        "url": {
+         "en": "https://www.vatican.va/content/francesco/en/audiences/2020/documents/papa-francesco_20201014_udienza-generale.html",
+         "es": "https://www.vatican.va/content/francesco/es/audiences/2020/documents/papa-francesco_20201014_udienza-generale.html"
+        }
        }
       }
      ]
@@ -1197,43 +1461,112 @@
        }
       },
       {
-       "type": "missingWord",
+       "type": "wordStudy",
+       "ref": {
+        "book": "PSA",
+        "chapter": 27,
+        "verseStart": 14,
+        "verseEnd": 14
+       },
+       "word": {
+        "original": "קַוֵּה",
+        "transliteration": "qavveh",
+        "gloss": {
+         "en": "wait, hope",
+         "es": "espera"
+        },
+        "body": {
+         "en": "The verb qavah is related to tiqvah, a word that means both \"hope\" and \"cord\" (the scarlet cord in Joshua 2:18). To wait for God is to hold on to a line that is tied to him.",
+         "es": "El verbo qavah está emparentado con tiqvah, palabra que significa a la vez \"esperanza\" y \"cuerda\" (el cordón de grana de Josué 2:18). Esperar en Dios es sostenerse de una cuerda atada a él."
+        }
+       }
+      },
+      {
+       "type": "crossRef",
        "ref": {
         "book": "PSA",
         "chapter": 27,
         "verseStart": 1,
         "verseEnd": 1
        },
-       "blanks": {
-        "KJV": {
-         "prompt": "The Lord is my _____ and my salvation; whom shall I fear? the Lord is the strength of my life; of whom shall I be afraid?",
-         "answer": "light",
-         "options": [
-          "light",
-          "road",
-          "song",
-          "wall"
-         ]
+       "links": [
+        {
+         "ref": {
+          "book": "MIC",
+          "chapter": 7,
+          "verseStart": 8,
+          "verseEnd": 8
+         },
+         "text": {
+          "KJV": "Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the Lord shall be a light unto me.",
+          "WEB": "Don’t rejoice against me, my enemy. When I fall, I will arise. When I sit in darkness, Yahweh will be a light to me.",
+          "RV1909": "Tú, enemiga mía, no te huelgues de mí: porque aunque caí, he de levantarme; aunque more en tinieblas, Jehová será mi luz."
+         },
+         "note": {
+          "en": "The prophet Micah speaks the same confidence from inside the dark, not after it.",
+          "es": "El profeta Miqueas expresa la misma confianza desde dentro de la oscuridad, no después."
+         }
         },
-        "WEB": {
-         "prompt": "Yahweh is my _____ and my salvation. Whom shall I fear? Yahweh is the strength of my life. Of whom shall I be afraid?",
-         "answer": "light",
-         "options": [
-          "light",
-          "road",
-          "song",
-          "wall"
-         ]
+        {
+         "ref": {
+          "book": "JHN",
+          "chapter": 8,
+          "verseStart": 12,
+          "verseEnd": 12
+         },
+         "text": {
+          "KJV": "Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.",
+          "WEB": "Again, therefore, Jesus spoke to them, saying, “I am the light of the world. He who follows me will not walk in the darkness, but will have the light of life.”",
+          "RV1909": "Y hablóles Jesús otra vez, diciendo: Yo soy la luz del mundo: el que me sigue, no andará en tinieblas, mas tendrá la lumbre de la vida."
+         },
+         "note": {
+          "en": "Jesus claims for himself what the psalm says of the Lord.",
+          "es": "Jesús reclama para sí lo que el salmo dice del Señor."
+         }
         },
-        "RV1909": {
-         "prompt": "Jehová es mi _____ y mi salvación: ¿de quién temeré? Jehová es la fortaleza de mi vida: ¿de quién he de atemorizarme?",
-         "answer": "luz",
-         "options": [
-          "canto",
-          "luz",
-          "muro",
-          "senda"
-         ]
+        {
+         "ref": {
+          "book": "JHN",
+          "chapter": 1,
+          "verseStart": 5,
+          "verseEnd": 5
+         },
+         "text": {
+          "KJV": "And the light shineth in darkness; and the darkness comprehended it not.",
+          "WEB": "The light shines in the darkness, and the darkness hasn’t overcome it.",
+          "RV1909": "Y la luz en las tinieblas resplandece; mas las tinieblas no la comprendieron."
+         },
+         "note": {
+          "en": "Psalm 139 says darkness cannot hide us from God. John says it cannot put his light out.",
+          "es": "El Salmo 139 dice que la oscuridad no nos esconde de Dios. Juan dice que tampoco puede apagar su luz."
+         }
+        }
+       ]
+      },
+      {
+       "type": "papal",
+       "ref": {
+        "book": "PSA",
+        "chapter": 139,
+        "verseStart": 12,
+        "verseEnd": 12
+       },
+       "quote": {
+        "pope": {
+         "en": "Benedict XVI",
+         "es": "Benedicto XVI"
+        },
+        "text": {
+         "en": "Even in the darkest nights of our lives, he does not abandon us.",
+         "es": "No nos abandona ni siquiera en las noches más oscuras de nuestra vida."
+        },
+        "source": {
+         "en": "General Audience, 14 December 2005, on Psalm 139",
+         "es": "Audiencia general, 14 de diciembre de 2005, sobre el Salmo 139 (138)"
+        },
+        "url": {
+         "en": "https://www.vatican.va/content/benedict-xvi/en/audiences/2005/documents/hf_ben-xvi_aud_20051214.html",
+         "es": "https://www.vatican.va/content/benedict-xvi/es/audiences/2005/documents/hf_ben-xvi_aud_20051214.html"
         }
        }
       }
@@ -1249,7 +1582,7 @@
       "en": "Psalms 34, 94, 147",
       "es": "Salmos 34, 94, 147"
      },
-     "keyCard": 3,
+     "keyCard": 4,
      "cards": [
       {
        "type": "verse",
@@ -1440,45 +1773,87 @@
        }
       },
       {
-       "type": "missingWord",
+       "type": "wordStudy",
        "ref": {
         "book": "PSA",
         "chapter": 34,
         "verseStart": 18,
         "verseEnd": 18
        },
-       "blanks": {
-        "KJV": {
-         "prompt": "The Lord is nigh unto them that are of a _____ heart; and saveth such as be of a contrite spirit.",
-         "answer": "broken",
-         "options": [
-          "broken",
-          "busy",
-          "loud",
-          "proud"
-         ]
+       "word": {
+        "original": "נִשְׁבְּרֵי־לֵב",
+        "transliteration": "nishberei-lev",
+        "gloss": {
+         "en": "broken of heart",
+         "es": "quebrantados de corazón"
         },
-        "WEB": {
-         "prompt": "Yahweh is near to those who have a _____ heart, and saves those who have a crushed spirit.",
-         "answer": "broken",
-         "options": [
-          "broken",
-          "busy",
-          "loud",
-          "proud"
-         ]
-        },
-        "RV1909": {
-         "prompt": "Cercano está Jehová á los _____ de corazón; y salvará á los contritos de espíritu.",
-         "answer": "quebrantados",
-         "options": [
-          "alegres",
-          "ocupados",
-          "orgullosos",
-          "quebrantados"
-         ]
+        "body": {
+         "en": "Shavar is the verb for shattering a clay jar. And lev, the heart, is in Hebrew the center of the whole person: thinking, choosing and feeling. So this is someone broken at the core, and it is exactly there that God draws near.",
+         "es": "Shavar es el verbo con que se rompe una vasija de barro. Y lev, el corazón, es en hebreo el centro de toda la persona: pensar, decidir y sentir. Se trata de alguien roto por dentro, y es justo ahí donde Dios se acerca."
         }
        }
+      },
+      {
+       "type": "crossRef",
+       "ref": {
+        "book": "PSA",
+        "chapter": 34,
+        "verseStart": 8,
+        "verseEnd": 18
+       },
+       "links": [
+        {
+         "ref": {
+          "book": "1PE",
+          "chapter": 2,
+          "verseStart": 3,
+          "verseEnd": 3
+         },
+         "text": {
+          "KJV": "If so be ye have tasted that the Lord is gracious.",
+          "WEB": "If indeed you have tasted that the Lord is gracious.",
+          "RV1909": "Si empero habéis gustado que el Señor es benigno."
+         },
+         "note": {
+          "en": "Peter borrows \"taste and see\" from this psalm for new believers.",
+          "es": "Pedro toma el \"gustad y ved\" de este salmo para los nuevos creyentes."
+         }
+        },
+        {
+         "ref": {
+          "book": "ISA",
+          "chapter": 61,
+          "verseStart": 1,
+          "verseEnd": 1
+         },
+         "text": {
+          "KJV": "The Spirit of the Lord God is upon me; because the Lord hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound.",
+          "WEB": "The Lord Yahweh’s Spirit is on me, because Yahweh has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound.",
+          "RV1909": "El espíritu del Señor Jehová es sobre mí, porque me ungió Jehová; hame enviado á predicar buenas nuevas á los abatidos, á vendar á los quebrantados de corazón, á publicar libertad á los cautivos, y á los presos abertura de la cárcel."
+         },
+         "note": {
+          "en": "The mission of God's anointed one includes binding up the brokenhearted, the same picture as Psalm 147:3.",
+          "es": "La misión del ungido de Dios incluye vendar a los quebrantados de corazón, la misma imagen del Salmo 147:3."
+         }
+        },
+        {
+         "ref": {
+          "book": "LUK",
+          "chapter": 4,
+          "verseStart": 18,
+          "verseEnd": 18
+         },
+         "text": {
+          "KJV": "The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised.",
+          "WEB": "The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor. He has sent me to heal the broken hearted, to proclaim release to the captives, recovering of sight to the blind, to deliver those who are crushed.",
+          "RV1909": "El Espíritu del Señor es sobre mí, por cuanto me ha ungido para dar buenas nuevas á los pobres: me ha enviado para sanar á los quebrantados de corazón; para pregonar á los cautivos libertad, y á los ciegos vista; para poner en libertad á los quebrantados."
+         },
+         "note": {
+          "en": "Jesus reads Isaiah 61 in the synagogue of Nazareth and says it is fulfilled today.",
+          "es": "Jesús lee Isaías 61 en la sinagoga de Nazaret y dice que hoy se cumple."
+         }
+        }
+       ]
       }
      ]
     },
@@ -1683,43 +2058,112 @@
        }
       },
       {
-       "type": "missingWord",
+       "type": "wordStudy",
        "ref": {
         "book": "PSA",
-        "chapter": 30,
-        "verseStart": 5,
-        "verseEnd": 5
+        "chapter": 131,
+        "verseStart": 2,
+        "verseEnd": 2
        },
-       "blanks": {
-        "KJV": {
-         "prompt": "For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the _____.",
-         "answer": "morning",
-         "options": [
-          "evening",
-          "harvest",
-          "morning",
-          "winter"
-         ]
+       "word": {
+        "original": "גָמֻל",
+        "transliteration": "gamul",
+        "gloss": {
+         "en": "weaned",
+         "es": "destetado"
         },
-        "WEB": {
-         "prompt": "For his anger is but for a moment. His favor is for a lifetime. Weeping may stay for the night, but joy comes in the _____.",
-         "answer": "morning",
-         "options": [
-          "evening",
-          "harvest",
-          "morning",
-          "winter"
-         ]
+        "body": {
+         "en": "Not a nursing baby but a child already weaned, two or three years old in ancient Israel (Hannah weaned Samuel before bringing him to the temple, 1 Samuel 1:24). The child rests on its mother not to get something, but simply to be with her.",
+         "es": "No es un bebé que mama sino un niño ya destetado, de dos o tres años en el antiguo Israel (Ana destetó a Samuel antes de llevarlo al templo, 1 Samuel 1:24). El niño descansa sobre su madre no para recibir algo, sino solo para estar con ella."
+        }
+       }
+      },
+      {
+       "type": "crossRef",
+       "ref": {
+        "book": "PSA",
+        "chapter": 4,
+        "verseStart": 8,
+        "verseEnd": 8
+       },
+       "links": [
+        {
+         "ref": {
+          "book": "MRK",
+          "chapter": 4,
+          "verseStart": 38,
+          "verseEnd": 38
+         },
+         "text": {
+          "KJV": "And he was in the hinder part of the ship, asleep on a pillow: and they awake him, and say unto him, Master, carest thou not that we perish?",
+          "WEB": "He himself was in the stern, asleep on the cushion, and they woke him up, and told him, “Teacher, don’t you care that we are dying?”",
+          "RV1909": "Y él estaba en la popa, durmiendo sobre un cabezal, y le despertaron, y le dicen: ¿Maestro, no tienes cuidado que perecemos?"
+         },
+         "note": {
+          "en": "Jesus sleeps through a storm. He lives what Psalms 3 and 4 describe.",
+          "es": "Jesús duerme en medio de una tormenta. Vive lo que describen los Salmos 3 y 4."
+         }
         },
-        "RV1909": {
-         "prompt": "Porque un momento será su furor; mas en su voluntad está la vida: por la tarde durará el lloro, y á la _____ vendrá la alegría.",
-         "answer": "mañana",
-         "options": [
-          "cosecha",
-          "mañana",
-          "noche",
-          "sombra"
-         ]
+        {
+         "ref": {
+          "book": "MAT",
+          "chapter": 18,
+          "verseStart": 3,
+          "verseEnd": 3
+         },
+         "text": {
+          "KJV": "And said, Verily I say unto you, Except ye be converted, and become as little children, ye shall not enter into the kingdom of heaven.",
+          "WEB": "And said, Most certainly I tell you, unless you turn, and become as little children, you will in no way enter into the Kingdom of Heaven.",
+          "RV1909": "Y dijo: De cierto os digo, que si no os volviereis, y fuereis como niños, no entraréis en el reino de los cielos."
+         },
+         "note": {
+          "en": "Psalm 131's child becomes Jesus' picture of the way into the kingdom.",
+          "es": "El niño del Salmo 131 se vuelve en Jesús la imagen de cómo se entra al reino."
+         }
+        },
+        {
+         "ref": {
+          "book": "JHN",
+          "chapter": 16,
+          "verseStart": 22,
+          "verseEnd": 22
+         },
+         "text": {
+          "KJV": "And ye now therefore have sorrow: but I will see you again, and your heart shall rejoice, and your joy no man taketh from you.",
+          "WEB": "Therefore you now have sorrow, but I will see you again, and your heart will rejoice, and no one will take your joy away from you.",
+          "RV1909": "También, pues, vosotros ahora ciertamente tenéis tristeza; mas otra vez os veré, y se gozará vuestro corazón, y nadie quitará de vosotros vuestro gozo."
+         },
+         "note": {
+          "en": "Like Psalm 30:5, sorrow has a night, and joy a morning that no one can take away.",
+          "es": "Como en el Salmo 30:5, la tristeza tiene su noche, y la alegría una mañana que nadie puede quitar."
+         }
+        }
+       ]
+      },
+      {
+       "type": "papal",
+       "ref": {
+        "book": "PSA",
+        "chapter": 131,
+        "verseStart": 2,
+        "verseEnd": 2
+       },
+       "quote": {
+        "pope": {
+         "en": "Benedict XVI",
+         "es": "Benedicto XVI"
+        },
+        "text": {
+         "en": "The child to which the Psalmist refers is now bound to the mother by a most personal and intimate bond…",
+         "es": "El niño al que alude el salmista está vinculado a su madre por una relación ya más personal e íntima…"
+        },
+        "source": {
+         "en": "General Audience, 10 August 2005, on Psalm 131",
+         "es": "Audiencia general, 10 de agosto de 2005, sobre el Salmo 131 (130)"
+        },
+        "url": {
+         "en": "https://www.vatican.va/content/benedict-xvi/en/audiences/2005/documents/hf_ben-xvi_aud_20050810.html",
+         "es": "https://www.vatican.va/content/benedict-xvi/es/audiences/2005/documents/hf_ben-xvi_aud_20050810.html"
         }
        }
       }
